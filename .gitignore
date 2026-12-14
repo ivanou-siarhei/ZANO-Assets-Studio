@@ -53,6 +53,9 @@ assets/.aistudio/
 SKILL.md
 START_HERE.md
 
+# Project documentation kept locally, not tracked in the repository
+/docs/
+
 # One-off migration/patch notes unrelated to runtime source
 PATCHES.md
 INTEGRATION.md
