@@ -11,6 +11,7 @@
   --border: #e6e9f1;
   --input: #fafbfe;
   --soft: #f3f5fd;
+  --date-color-scheme: light;
   min-height: 100vh;
   background: var(--bg);
   color: var(--text);
@@ -28,6 +29,7 @@
   --border: #303955;
   --input: #11172d;
   --soft: #202945;
+  --date-color-scheme: dark;
 }
 @media (prefers-color-scheme: dark) {
   .app[data-theme="system"] {
@@ -43,6 +45,7 @@
     --border: #303955;
     --input: #11172d;
     --soft: #202945;
+    --date-color-scheme: dark;
   }
 }
 .header {
@@ -549,6 +552,9 @@
     padding: 9px 7px;
     margin-top: 6px;
     font-size: 12px;
+  }
+  input[type="date"] {
+    color-scheme: var(--date-color-scheme);
   }
   button {
     background: var(--soft);
