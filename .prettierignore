@@ -1,0 +1,7 @@
+.development-data/
+.next/
+out/
+node_modules/
+pnpm-lock.yaml
+docs/00_COMMON.md
+docs/SPEC.md

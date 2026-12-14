@@ -1,0 +1,5035 @@
+{
+  "schemaVersion": 1,
+  "observedAt": "2026-12-12T08:20:06.988Z",
+  "sourceRevision": "a92d94e1a26c2accd13558d3145e9e26c9a062af345e1259ad6c4385f08d8044",
+  "sourceCommit": "50eab10a705b6e37b69d8711516c73fa32b3d988",
+  "sourceUrl": "https://github.com/ivanou-siarhei/ZANO_Assets-Radar/blob/50eab10a705b6e37b69d8711516c73fa32b3d988/data/preview-snapshot.json",
+  "trust": "Single-source preview; not independently verified.",
+  "assets": [
+    {
+      "assetId": "000bbf5e428c2220488163ce41e25eaf8d82f77703fd5f058add7d11ed331efc",
+      "ticker": "BLAZE",
+      "fullName": "BLAZE"
+    },
+    {
+      "assetId": "005121b28c23935cd2516297f4337bde7cbeb0a5a30e76dfd2529d51afb2f0bd",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "0069415f25dcd7274998ddcf29aaf2ad80f524259deca3775de2d1acf5e958e4",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "009442c5ba24ccd777011a556a13b9364c9fda01b04d6b676d7ef8c32daeef9f",
+      "ticker": "GBz",
+      "fullName": "Trustless Union Goldback"
+    },
+    {
+      "assetId": "0095a07eadabf4cf2a1cfe8fcad18082c4e7674d0bac753771518cb4214e6ef2",
+      "ticker": "LEO",
+      "fullName": "Beer Leo"
+    },
+    {
+      "assetId": "00bddc88ea67c5ca67612bd1a6cc518caec37e7bdc7b5a6b8bbd75b609b4590d",
+      "ticker": "#BADASSET#",
+      "fullName": "ghfhf"
+    },
+    {
+      "assetId": "00e64d85fe45bb4fd86a7407691980bc0c32faee5af6f599740cb911653c6552",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "011dc651890de3e62df69d457f65c21a45b633a8452ba72c94bd8c5be1c88a12",
+      "ticker": "RPT",
+      "fullName": "RPT"
+    },
+    {
+      "assetId": "012173a8d49688eb83093eca8ea5e12b77c84da9fe87bbee17880093294467df",
+      "ticker": "BTCTKVR",
+      "fullName": "Bitcoin Takeover Podcast S15 E60 Airdrop Token"
+    },
+    {
+      "assetId": "013f068fd37ec6f629440a371332fffba3292385e9a20ab87ebcd9eedf963bbe",
+      "ticker": "AARON",
+      "fullName": "Aaron Coin"
+    },
+    {
+      "assetId": "01bf2650e4e8ace3bfbc18dc68e262a331eb2060b9dd38fb25ad8c954f769acb",
+      "ticker": "TESTLONG",
+      "fullName": "vvvvvvvvvvvvvveeeeeeeeeeeeerrrry long full name"
+    },
+    {
+      "assetId": "01c901091aa096a27c810ae6f3895c4d244f15d5784745654d2b450581ede013",
+      "ticker": "TRX",
+      "fullName": "TRX1"
+    },
+    {
+      "assetId": "0204cc9b98da0ddff9aeda9ea95de78505fb95f2a2ab716af91ea0d27d9b2722",
+      "ticker": "zZORRO",
+      "fullName": "Zorro"
+    },
+    {
+      "assetId": "0243e508ef5ac1b49bb793589ca4fa3b89a963104d3e6379fe36de3074db92c0",
+      "ticker": "SSS",
+      "fullName": "Solarsnakes"
+    },
+    {
+      "assetId": "02666f877d5c802e60723155ce59e596073e03fa2df2b67738a63b0239a3335e",
+      "ticker": "TEST10",
+      "fullName": "rtfdfg"
+    },
+    {
+      "assetId": "03061255df8dd74dc28df21cf7e54b8184f85bd12338af706399d7d882f99459",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 9459#"
+    },
+    {
+      "assetId": "0307c685ff4171a185d69ecb144fafd5f71a16c441427d4e810cbe9765d8a1dd",
+      "ticker": "BestCoin",
+      "fullName": "BestCoin"
+    },
+    {
+      "assetId": "033fef87e93118b1ed64e2555a082bb8bead435090d7afcbae21e4754a8148f4",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 48f4#"
+    },
+    {
+      "assetId": "0388f5fe8c0571b12f0fb02bb33de5411160d812cd2e5828f9dca423b727a4eb",
+      "ticker": "LUCY",
+      "fullName": "LUCY"
+    },
+    {
+      "assetId": "039ed2d552a583b0a274ee2338f233e02484535227599ed07957c0295db5706c",
+      "ticker": "BAYC",
+      "fullName": "#bad asset name 706c#"
+    },
+    {
+      "assetId": "03c91ff514a2aaf1c6fb8a8a2f4731f9a5274233780e0224805f1c9f1279a03b",
+      "ticker": "USDZ",
+      "fullName": "USDZ"
+    },
+    {
+      "assetId": "03f791a42cf0f3ac559d079519e556fd0752f2d5a0392984c79d808d06317684",
+      "ticker": "TKN",
+      "fullName": "Token"
+    },
+    {
+      "assetId": "040a180aca4194a158c17945dd115db42086f6f074c1f77838621a4927fffa91",
+      "ticker": "BTCX",
+      "fullName": "BTCX"
+    },
+    {
+      "assetId": "0444441e41e0e2db8db17b38ffd02840dc9309a4ff2db3cf2b996ff1cda0aaeb",
+      "ticker": "AW",
+      "fullName": "Aga W"
+    },
+    {
+      "assetId": "047bfde56fa6b6a928300967087ecec1c6a2a90333fbbfa9e8bdc58934c1788d",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 788d#"
+    },
+    {
+      "assetId": "04e63e6c85ed84be3ec359aa7f89868d86ee66bc8670df32e704554b35b3687c",
+      "ticker": "1234",
+      "fullName": "1234"
+    },
+    {
+      "assetId": "052e0b14606c2fb120bbf103ddc03bc49e0d1bb44dd207efda25326baf099d4c",
+      "ticker": "BHDDD",
+      "fullName": "Donny Does Dollar"
+    },
+    {
+      "assetId": "053b9c8a61944e7d3ceb7ce9da2fe5fdd2e30f9cb76c43aa7ba543d3725af949",
+      "ticker": "TEA",
+      "fullName": "TEA"
+    },
+    {
+      "assetId": "0613204733448a24c56ad6ecee8660a11b6d7227b7e7fc611463bc99ed63e522",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "06590bcea32d5073122b40e7b826e000163108255f05a5785a9f44c077b65698",
+      "ticker": "RTT",
+      "fullName": "Realist Test Token"
+    },
+    {
+      "assetId": "0665dbf1cd49329e09d002614d62bc3bb5cc736e63b5598b55687101283c9679",
+      "ticker": "Spot",
+      "fullName": "Sportyex"
+    },
+    {
+      "assetId": "0697b2bf649196b3306a33ecfd232ebda50cc15ff6554a7cfb7281d29c377441",
+      "ticker": "#BADASSET#",
+      "fullName": "Test "
+    },
+    {
+      "assetId": "06a41916d66f8ac83138c4c5ff5cdff38efc4ab86655a10e1e107c497021b8c3",
+      "ticker": "GCN",
+      "fullName": "G coin"
+    },
+    {
+      "assetId": "072b25a32dd8f653e6eead64cda3d1482691db9d33d35b18cf54095de9a26be9",
+      "ticker": "ZIGGY",
+      "fullName": "Ziggy Stardust"
+    },
+    {
+      "assetId": "07d6c666619f5161953ea5996ac08abd43cfd1de7aae5c3f9f6978bbb02b7777",
+      "ticker": "NEM",
+      "fullName": "Nemesis City"
+    },
+    {
+      "assetId": "07fe7a7b8ace65aa1c0ecf27f856d048b371a1a02a0efac28458f2beecb2e8a4",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "081b4eeb86b680838442fa40d7cd8c00144972c69e3083a01acc5fb3cb5df15d",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "0875839bca55f07d12bfe00ffdb06abfe5605f80215dc186a0e39181060cefb7",
+      "ticker": "ejanode",
+      "fullName": "ejanedefurio"
+    },
+    {
+      "assetId": "08c1962bac43f9414fd22101c7c35435664ad080fcc667fce1e1297bb8a6733d",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 733d#"
+    },
+    {
+      "assetId": "08ea3d27e5486afdc946ab04df3bdf7f6111116b8ff909d964379d040ef380bc",
+      "ticker": "TMSA",
+      "fullName": "Temsa Token"
+    },
+    {
+      "assetId": "08ed138f78d3cc1f1cf77041b255dea7a77fdedea47d2d27c386245332c15968",
+      "ticker": "MFP",
+      "fullName": "Max Friendship"
+    },
+    {
+      "assetId": "08fdbefd6af76aaeb8e9bae10c8760da2cece809130b8a35c28429c66b8d4c1c",
+      "ticker": "GHOST",
+      "fullName": "GHOST"
+    },
+    {
+      "assetId": "090b43597ce8b700c30bbf255f255c2e2ffd54aa16534e2175c46301263a10fb",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "09172ac3e61b9d7f5375210d2f34009e13aeedec594be305a51971024203649c",
+      "ticker": "#BADASSET#",
+      "fullName": "Test 6"
+    },
+    {
+      "assetId": "091c4d8f3ddc47960de4aa371cb8cd9a8b5730a680c535401edeeb6988fc2e1d",
+      "ticker": "DOZ",
+      "fullName": "DogeOnZano"
+    },
+    {
+      "assetId": "092dfc928c77cd41e97657c8d1a234099623b8378ce422c2d0b2a62a60fbc36f",
+      "ticker": "HACK",
+      "fullName": "Hackoin"
+    },
+    {
+      "assetId": "0940ed65910839c04214d511edfb220c0648e6aba34d8f4c0aae7c62db361e9a",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 1e9a#"
+    },
+    {
+      "assetId": "094aad120bb4663a17b18201c5ffcc3cebf645dd24720c6f4965091501b2fb52",
+      "ticker": "HUE",
+      "fullName": "CHANHDAYHUE"
+    },
+    {
+      "assetId": "0975fcd265fee2557c6bc44148b992f23ddbf18f7f20b319655b04df772b6ae6",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "09ba22ccc8d3fd606d565b035a151dea0919ff41e9658dedea8abb23776d80ec",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "09ebb9e8f691d3a83ad74a59c73c8203187bf28f60e46a75883fe852f2c1ba6d",
+      "ticker": "Happy",
+      "fullName": "Happy Coin"
+    },
+    {
+      "assetId": "09f52c690ffbadf04f1870e8526b6a41414571ebdc390e7cae90029d05da1b1a",
+      "ticker": "brics",
+      "fullName": "brics"
+    },
+    {
+      "assetId": "09fc6c4290c28ad6b41e86df53fe3eea75c458319c86cb93d8346c8d98072402",
+      "ticker": "NEWZBT9",
+      "fullName": "newZBT9"
+    },
+    {
+      "assetId": "0a1e22f0e0eb3a766de5c02b9a974913ce1c2cd10d81490c75b82705bc2ae111",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "0a3a6e30b5e2f536f06530caca372a5c23d67c0870bdfce922d7ce0f9634f77d",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "0b6957c65325ad26438e7ab5ac0dcb0c2fbaab8358287319223369a155246743",
+      "ticker": "XRP",
+      "fullName": "Ripple"
+    },
+    {
+      "assetId": "0b72050789db35424d0a04e2ae1b6917051e5172990a40922a1e13c2d34962ca",
+      "ticker": "GAZA",
+      "fullName": "GAZA"
+    },
+    {
+      "assetId": "0bc65068858933cb622794dfe6fedcf0fca469569081b019e8b7fbcd80a2f3a1",
+      "ticker": "AND4",
+      "fullName": "Andrew asset 4"
+    },
+    {
+      "assetId": "0bcb3f9c44b271c03af05108057e518f7fa94b402264e6a8e2995e298e551c72",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "0bfe73c9f06bb747c3641270ce2cd3b7905bb43a00cb16010356c64476033f58",
+      "ticker": "42kcoins",
+      "fullName": "42kcoins"
+    },
+    {
+      "assetId": "0c140adfe5b2ca13bbba4038e5db3aa2d94c42dc23dc30653900148f8d5113f8",
+      "ticker": "FUN",
+      "fullName": "Funny Asset"
+    },
+    {
+      "assetId": "0c628c99e972678e559deee0fc24f6bcde715f849a9fb2bb535d4f1727596e67",
+      "ticker": "ASH",
+      "fullName": "Ashor"
+    },
+    {
+      "assetId": "0cd46bb17438a69a842058142ef6adf5b28e23decc80330365f4faf18ee9cfd4",
+      "ticker": "NAVI",
+      "fullName": "Navigator"
+    },
+    {
+      "assetId": "0d1546ff00a410610896527c445b25db9f4ce12e6ccdb6ad8f974b5bda1d3ddd",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 3ddd#"
+    },
+    {
+      "assetId": "0d391afba74bf713926504e37e20af2a7d3fd0eca984e7cfe2e1729d4313a9bc",
+      "ticker": "T1",
+      "fullName": "Type 1"
+    },
+    {
+      "assetId": "0d71e577badb70db38889b456add71cd70f09eb272213adcdc91228ab8a6afce",
+      "ticker": "SEGA",
+      "fullName": "#bad asset name afce#"
+    },
+    {
+      "assetId": "0d7d4e497137f2a2eb3d31bbfe6f9e57c102b6a779c4547f84dcdb78ee7fee60",
+      "ticker": "GOOF",
+      "fullName": "GoofyCoin"
+    },
+    {
+      "assetId": "0de87836bc019f68608e3a1dae8cd777887270f528ff808d06454648f2263b9f",
+      "ticker": "#BADASSET#",
+      "fullName": "UnPit"
+    },
+    {
+      "assetId": "0deeba9cdd838bd9273e9731522233343428dc3463442770e78d1238f7bde04a",
+      "ticker": "CLEO",
+      "fullName": "CLEO"
+    },
+    {
+      "assetId": "0e58050e6733a45c0269d11314081f78888b9d82c6942383e29ba1e2ddc91bba",
+      "ticker": "PUMP",
+      "fullName": "Pump it Up"
+    },
+    {
+      "assetId": "0e7b4d46c2ba1824fef44cacad6540bd8b744cc96b293d4e1beca136ca448c66",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "0e81c0354c8eace04b4b5988a9691253d0887b2e4d92a4fac1fb84761dbc69a3",
+      "ticker": "FDD",
+      "fullName": "Freedong Dollar"
+    },
+    {
+      "assetId": "0e9dff3b079394b1f2677667a2504664b36f5f6a9a004bfb8e7c107635f01c7c",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "0f08121758200a8f510c6dcad3d79581fa731121825aa43604e76a38e9378f21",
+      "ticker": "SeX",
+      "fullName": "Sex coin"
+    },
+    {
+      "assetId": "0f19cf211749977e6a228a1ce84fa46fa2774d396be97281f7f79c602dc74346",
+      "ticker": "UGC",
+      "fullName": "United Guild Council"
+    },
+    {
+      "assetId": "0f1fef247507202b2c1d4b4a58d2f0051352f2d214a6618fd12653b5ae7b90ed",
+      "ticker": "AND",
+      "fullName": "Andrew asset"
+    },
+    {
+      "assetId": "0f6720213967928b2121e647825e57a85ecf211d47ca719ee30c72b02ac184e2",
+      "ticker": "test1",
+      "fullName": "test token1"
+    },
+    {
+      "assetId": "0fac0b76c04a8046c05fa48a8ef2faefb622a9284acbdda4d7e2bb2e89a9b2c8",
+      "ticker": "GXYP",
+      "fullName": "GalaxyPlatinum"
+    },
+    {
+      "assetId": "108a45b4c6b3b42f438aa2f1c61aea786a49d0ee8d1a05466f11d212ebf96c71",
+      "ticker": "fJPYT",
+      "fullName": "Fake JPY Token"
+    },
+    {
+      "assetId": "11542c31965f0fb197be47f454f72966b6035e29830e7d0b557120d8ae62734d",
+      "ticker": "usd",
+      "fullName": "usd"
+    },
+    {
+      "assetId": "1172819be5d4b5140845d58e245b86c1533f733092e4dc83761c0df5dea365ef",
+      "ticker": "RBM",
+      "fullName": "ROBINMOOD Token"
+    },
+    {
+      "assetId": "118b6ad5b0f410cf0db9804d65c7f654004ac3e1e9daee74ad7359f8edcbd9cd",
+      "ticker": "BYR",
+      "fullName": "BOYR"
+    },
+    {
+      "assetId": "1190b91504505c72680918cd8f291bcc88f6305c028f716cc8b719b715fb0ba5",
+      "ticker": "BRRR",
+      "fullName": "Money Printer"
+    },
+    {
+      "assetId": "11b747f0138981c01848c21d68e9d5102e912884a7845bfd6d37b6acb5332856",
+      "ticker": "AND9",
+      "fullName": "Andrew token 9"
+    },
+    {
+      "assetId": "121eae3c605660c7840261cefeeb5e9e8d3edd62287dad9230a187d627704498",
+      "ticker": "CBT",
+      "fullName": "City Boys Token"
+    },
+    {
+      "assetId": "1226454696270d3f0769c5da44470cdad111aea2386d7be806ff60b4e8fe48a3",
+      "ticker": "CX",
+      "fullName": "Cessation"
+    },
+    {
+      "assetId": "12d4eff137563670b339b501b94ef6fae4c4791e38d976c16872220365f10d24",
+      "ticker": "NEWZBT2",
+      "fullName": "NEWZBT"
+    },
+    {
+      "assetId": "132320c4a87440d9308fe30fa673a93a42de94fe1311edc4801e98d067c1c7dd",
+      "ticker": "LW",
+      "fullName": "LESZEK WROBEL "
+    },
+    {
+      "assetId": "13710972293b66e4127d28ceead99e82a41f29924f73dc15827b09ccf21ab72d",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "13792ae8994ff5c0fb748e70a908366307dded5a2b3c5a833a868c259753b909",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "139ff3f45284c1023e0f3fec00356b51d43a3a8f8398d1ee65272d464b681e74",
+      "ticker": "MAX",
+      "fullName": "MAXtoken"
+    },
+    {
+      "assetId": "13c1ad359d4a6cbf2bb04cbc18d9e8acc55623f65c45fd4e8e8d6bfc7eb799d3",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "13c70050f996e63509fe57a576340b50a2345b5612a6599e0073f38777d58675",
+      "ticker": "newZBT5",
+      "fullName": "NEWZBT5"
+    },
+    {
+      "assetId": "140e2cb129ad0e71fb5a41b1cb7c130445d51cd7b4d78b334bce51a77caf8575",
+      "ticker": "zwif",
+      "fullName": "zoidwifhat"
+    },
+    {
+      "assetId": "1438e933af8cb98592fcdd02dd34263bbd9d51ddc45c166dde9e20100ce334b8",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "144201e3e0888f3a4609d40c5ba412ef9b182094be7c40399a841cd042f0ba7a",
+      "ticker": "NRG",
+      "fullName": "NRG "
+    },
+    {
+      "assetId": "14f7c00099981733cd56ea048a86420afaa46917315ba000439fa27154c9920b",
+      "ticker": "KSN",
+      "fullName": "Kerosene "
+    },
+    {
+      "assetId": "151e301f0881114d2e94e3486dd19236f094a08d2741cfcce707b468e811bbc6",
+      "ticker": "JX",
+      "fullName": "Jinx"
+    },
+    {
+      "assetId": "15a35206a3818cfb1262f3bc48f342fe868ebee4497073831ee073e9b16fb790",
+      "ticker": "Hh",
+      "fullName": "Gus"
+    },
+    {
+      "assetId": "15b8bf061b97fd446dd9448068b1cfb4831600175cd5f53457bb9f1915b92963",
+      "ticker": "Cece",
+      "fullName": "YuShouldAskCece"
+    },
+    {
+      "assetId": "15cdf8abaf9cc3d9ea3e7b2dc874b24b6e4e57064ea68a610b68601542dcce1a",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "15d4318a6af05abfc5d0b077a6b36efc788f97f935e09ed2e6158894df3e7137",
+      "ticker": "ZAsdgghvghhhh",
+      "fullName": "ZAsdgghvghhhh"
+    },
+    {
+      "assetId": "16204a1204fbe1864f8fd564ef2c7e638e035567955e3dbf90f90877e3d08548",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "164b96cb15cb60df96e76af251979dea2a915c1040573e75fc67c2673b30bbf1",
+      "ticker": "TTTTT",
+      "fullName": "tyrty"
+    },
+    {
+      "assetId": "16aec1f95bb171a8e088c54288d9c28d9afd9a29fdfd27cef5146d7e822f82a8",
+      "ticker": "CT01",
+      "fullName": "LautyStlaker8"
+    },
+    {
+      "assetId": "16c265faefad6d05f2cb1a713703d6165876c4fe5ea0c451ffb0c5a45b7dfaa8",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "16d7f966ab443acf755787fbe1f9c11b1246f80efb73faa31ca8d44fd9514c63",
+      "ticker": "UNC",
+      "fullName": "UNC!"
+    },
+    {
+      "assetId": "175b8514cce9ff7c0085f229c837cd2c7ad602c7260a00750aa557c5f3af2e32",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "1768b5d58df06ad971dda3826bcc92e34dd0ada9501601725ac7f914c54b5597",
+      "ticker": "DoomCoin",
+      "fullName": "Ddddd"
+    },
+    {
+      "assetId": "1782ca0e08c49b8d375e92d8320db96be6aa6701b41ff90f3017d97a9f37e24f",
+      "ticker": "ROOK",
+      "fullName": "ROOK"
+    },
+    {
+      "assetId": "178f425adbdcb5c7747d4d4c1750f3e3502ae429fb563f41e1430f0fd6996e88",
+      "ticker": "ZBT",
+      "fullName": "ZBT"
+    },
+    {
+      "assetId": "17c3094e9f8aa08bd11c880fa9612d2eb36d6f647cae3713e3099aa94c83966b",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "1808d625e25234570e47726a50b97b2a149e2d6f2f171c40b5d26f7cc14b3712",
+      "ticker": "DTH",
+      "fullName": "Depth"
+    },
+    {
+      "assetId": "181a799da16a89ea6c860f1eb3f92c3966a3d6c3fb37acf9c303b4fc679e9cd3",
+      "ticker": "VLD",
+      "fullName": "#bad asset name 9cd3#"
+    },
+    {
+      "assetId": "18466b2568aab7c79ddbed264856122e186a1219e753d3f8b469cce2315bfe63",
+      "ticker": "SSSS",
+      "fullName": "Ssss"
+    },
+    {
+      "assetId": "18a71830686b719808ce19a5d391ea635e85d91cb886931ba2880a76cc9cede7",
+      "ticker": "FCL",
+      "fullName": "Fuck Control "
+    },
+    {
+      "assetId": "18c9feacd190c181f47d208c10a2024bf444af5dcb431a06bcc2fa23bb5047c2",
+      "ticker": "SOT",
+      "fullName": "Sovereign T"
+    },
+    {
+      "assetId": "18dd868a14a9abff01e6e51f1fd90699e24113f0b28a6039e3cfa254a7b2364f",
+      "ticker": "DOGE",
+      "fullName": "Dogenero"
+    },
+    {
+      "assetId": "1925ea31be4d01b2de8994f045f12231d09edba7218511f6606ebe43490fe77e",
+      "ticker": "PLOT",
+      "fullName": "Gunpowder"
+    },
+    {
+      "assetId": "193e3ded15a5fbc6503c156d08fe373f390afacfe852c8fb22ab6312638a30b7",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "19762a4c77346c04303725ef700f3e282ed32b5239b7354c21bb93df89f392c3",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "1980e5e264fb6baef5e08bc2796e3adab2ad0d3c3bf808f8182d5c4e81207d3c",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "199efb2eb199950de2b95272b2fcafca0fe95f12a29120e197c29ef2a6293f9c",
+      "ticker": "test4",
+      "fullName": "TEst name"
+    },
+    {
+      "assetId": "19ae2b5837c8e4917d088f2bb0113ad3b32651ed8f23cfab0463b19600f1ca7d",
+      "ticker": "#BADASSET#",
+      "fullName": "Test 5"
+    },
+    {
+      "assetId": "1a0f4314748940d3a9f2dd6d18c253c5a7f1b62c62b168177decaff8b776e083",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name e083#"
+    },
+    {
+      "assetId": "1a5617ba03614e467e6f4807309db472de00b18b3ec14aa2b95b71444b6e7cd6",
+      "ticker": "PRIVACY",
+      "fullName": "PRIVACY Token"
+    },
+    {
+      "assetId": "1a5aca988c96f719a8ff4c4cc7809320adb9714213722fb8feefc0632678932b",
+      "ticker": "sanyaPIDOR",
+      "fullName": "sanyaPIDOR"
+    },
+    {
+      "assetId": "1a7a4cf9b14fd8eea96de75a5f35c7ae74cc9e357dc41208f035075d1cf10153",
+      "ticker": "OCN",
+      "fullName": "Ocean"
+    },
+    {
+      "assetId": "1ae2456e016d3835f3e20f1b7e819db1905513242b836f63df3d304846e6d2d1",
+      "ticker": "DP9",
+      "fullName": "#bad asset name d2d1#"
+    },
+    {
+      "assetId": "1af8ab399fc86b22ab15da7eb3fc77fd55ad539d499285afdfa790ec2dd3a3be",
+      "ticker": "DDP",
+      "fullName": "DDP"
+    },
+    {
+      "assetId": "1b6a196403bec52d6ee138915481d4de50b09224d1e71414d870bf075918ae58",
+      "ticker": "MXC",
+      "fullName": "MAXI"
+    },
+    {
+      "assetId": "1b873042a78ea7228cbcbfaa0b59c502cf6b4d93a6300cfa5c33945023510bee",
+      "ticker": "FCK",
+      "fullName": "Fuck society token"
+    },
+    {
+      "assetId": "1b9313c0ef647f208aab7cd5a07e6d80b5e586a40724cc0430eb3dd4d58c43eb",
+      "ticker": "CAFE",
+      "fullName": "Digital Coffee"
+    },
+    {
+      "assetId": "1bd2b1ffac8a83c4eb55872df6951cb63c2855c79d959e1a6c9aea1976e9e486",
+      "ticker": "USDC",
+      "fullName": "Ocean USDC"
+    },
+    {
+      "assetId": "1c1239a72d6fb3da83ceb28a5417d7ccae9fa15300c4e2c986da9357c4c6a305",
+      "ticker": "KAURMA",
+      "fullName": "KAURMA"
+    },
+    {
+      "assetId": "1c3f3658c0cddf56dd7b1a59a9595de3eab8285867f4979ebb4c03ee0a124718",
+      "ticker": "INKLESS",
+      "fullName": "Inkless Utility Token"
+    },
+    {
+      "assetId": "1c556777a52f9e3ff98e30af9771a1f64aea3fce02f13f22106f65fc5c5bdc64",
+      "ticker": "JOSH",
+      "fullName": "JOSEPH "
+    },
+    {
+      "assetId": "1c9b97973176f1c7ae32cdacaf507ef45cfcb2cb595c4229d17edfc89fef84d0",
+      "ticker": "STC",
+      "fullName": "Streetcoin"
+    },
+    {
+      "assetId": "1cc80e360184a3958d44598bba45d868626992992efe2501cc7a8018c39dab60",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "1cfa09d3d1a7aa5e83b6ee32eda12b476004b5c2140e29e04a4fbc237445f84a",
+      "ticker": "#BADASSET#",
+      "fullName": "KKK"
+    },
+    {
+      "assetId": "1d41a142e50cabda624509bed12c6eb64607cca18cbb3b43dc6b2993ceafa13f",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "1da579d60966ad96c3ca125d5c92081f02d99c9133513463b45f18bad3bc7b32",
+      "ticker": "BANDZ",
+      "fullName": "BANDZ"
+    },
+    {
+      "assetId": "1de4e46be150f0d0288bfa9ac7ba681e3673027a4b76e4dabd6c01699b911092",
+      "ticker": "MBTD",
+      "fullName": "MBTDel"
+    },
+    {
+      "assetId": "1dfdcc4ebb4219e30e2bd4d93b11ce505efe93670fdbd18cd06523f7aa2c3945",
+      "ticker": "cBTC",
+      "fullName": "Confidential BTC"
+    },
+    {
+      "assetId": "1e2c47a6b57a53e45f1b98bf23ccff83b2de2ae5b7258e06254b893c0d31bb2d",
+      "ticker": "CCT",
+      "fullName": "Carroll County Token (New Hampshire)"
+    },
+    {
+      "assetId": "1e9feb2aee3b12280d476177581b99d8f7d866d5eadeb301f81ab739536a2516",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 2516#"
+    },
+    {
+      "assetId": "1ea4a37f87b6035f9aef463bd066852b5a37a5489fdd00d0791511300651a449",
+      "ticker": "Tzena",
+      "fullName": "Zena test"
+    },
+    {
+      "assetId": "1f206abf7fac289f673621e6dd7de6cae9c305176e0288fe0ccf7b5ba7809e28",
+      "ticker": "TRUMP",
+      "fullName": "TRUMP"
+    },
+    {
+      "assetId": "1f2bce6174650b892819ace1acc0afac2291c30adabf3ff899bf269636bbfd30",
+      "ticker": "TMS",
+      "fullName": "The Millennium Society"
+    },
+    {
+      "assetId": "1f507197ab87979a45dc575f155e3dc129269124473608ac1c8b27948f884bbf",
+      "ticker": "TGCToken",
+      "fullName": "The Greatness Clothing Token"
+    },
+    {
+      "assetId": "1f9042b822134a365774ef506fec461d012659b957ff6295e597cb2358bd005e",
+      "ticker": "TUD",
+      "fullName": "Trustless Union Dollar"
+    },
+    {
+      "assetId": "1fa8b811e27867dcd32d7268e6f496c91f0b47835d5621df5965367df0d35bd8",
+      "ticker": "PXLP",
+      "fullName": "Pixel proof "
+    },
+    {
+      "assetId": "1fd7ffad1b5a0bf88a4df3f348288029f246e88c1e74a8db33671a7841518d5d",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 8d5d#"
+    },
+    {
+      "assetId": "1fded48eae47156d9b1f224f058e035487fe32bb80d0425daa8337c35c7b2054",
+      "ticker": "ACT",
+      "fullName": "Actuation"
+    },
+    {
+      "assetId": "20056545762e0c7482f42a8a7bc71662d418f42c3f5e8ba840dfb32294879517",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "205d37c378103553c9f219e1cf6db811f5ffd17fa687ce603c1f2e3e687aec81",
+      "ticker": "RUB",
+      "fullName": "Ruble"
+    },
+    {
+      "assetId": "20898cedbf0bb905103b08501d35bd03402d944724382cb1ec37d380bfd4299f",
+      "ticker": "dBT",
+      "fullName": "davidBlanchet Token"
+    },
+    {
+      "assetId": "209ca13faea277dd1fa9943bcf662e88edc8c4a5124e6724d4f660f594c3d615",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name d615#"
+    },
+    {
+      "assetId": "20a927e9b6e9817560715f96c8bb40d7a59cb4c9a838f858f7a1f16446d819bf",
+      "ticker": "YB",
+      "fullName": "Yusuf Abdullahi "
+    },
+    {
+      "assetId": "20e12d3459f3ccc86901d3bc95f72407c0fdce23f1ee035a52a0efb9daeb5cd3",
+      "ticker": "RRMA",
+      "fullName": "Roraima"
+    },
+    {
+      "assetId": "20eb2322b76658650c50d77159c634e3e23917f04b1302b6cfa7dc4e6daedf46",
+      "ticker": "fGBPT",
+      "fullName": "Fake GBP Token"
+    },
+    {
+      "assetId": "20fe23de9961d7718e3429df3ca744de2f96a091e294a788b578985f2af8d73e",
+      "ticker": "NTC",
+      "fullName": "Netcoin"
+    },
+    {
+      "assetId": "210fdb8a22f47c16ca02462d941a3d7f99da3f57e54b9a05a68f8a1f545836fc",
+      "ticker": "MT",
+      "fullName": "Medieval Tavern"
+    },
+    {
+      "assetId": "21360b538089e692cc84b6a815673bb3707c04ca841bf7b5a735f43167b819e5",
+      "ticker": "TLP",
+      "fullName": "Tulip"
+    },
+    {
+      "assetId": "21a226abddd0fcf771fb6187adccd8b0727e1f73d7b9679d6950a15db029dc22",
+      "ticker": "xzr",
+      "fullName": "zonero"
+    },
+    {
+      "assetId": "21d0efcf124c2b2fa4f32b696deba66ce6f7352e5279f021094f9a6fd9626427",
+      "ticker": "LC",
+      "fullName": "Lara Capture"
+    },
+    {
+      "assetId": "21ff3b52d5df7651192c08102eecf45264a8cb6c696774271ff0b42370f46c2e",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "221d55ca7e484cb896d6a9f563c928de4ee310ca829709380cf23ae2ce77ca45",
+      "ticker": "fusd",
+      "fullName": "86143388bd056a8f0bab669f78f14873fac8e2dd8d57898cdb725a2d5e2e4f8f"
+    },
+    {
+      "assetId": "22258e14fa71c99a4c9093a7dd866c90c7b1d3e3148c2f3bd9ddd037509e0f1c",
+      "ticker": "GXY",
+      "fullName": "GalaxyCoin"
+    },
+    {
+      "assetId": "2238d746718deaddac273191ace0b041bad466f96f2ff4938b5abb728115b96a",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "22d9aae763d6df37ae2d47eccdf5b9a870bfa607c4e5d397460d8aff06146583",
+      "ticker": "ttttttaaa",
+      "fullName": "tat"
+    },
+    {
+      "assetId": "22e58a9f5d7abeb5a5d6b53050bb736b75a995435e0df027b00a5eb26643e412",
+      "ticker": "MBT",
+      "fullName": "Tech Monk"
+    },
+    {
+      "assetId": "2306953779b81facf66994442e3907ddbefef47a6a749540e09ebf80a017f477",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "2353a9d0947136bf2bba115d1e4d35be4d77b9980896a4290141378fb30030bf",
+      "ticker": "Testcoin",
+      "fullName": "Test"
+    },
+    {
+      "assetId": "24819c4b65786c3ac424e05d9ef4ab212de6222cc73bc5c4b012df5a3107eea4",
+      "ticker": "DAIX",
+      "fullName": "DAIX"
+    },
+    {
+      "assetId": "24cef84a76c4fe925bddd7d50b756cf482b67a6fa93ebbc4d9c8cc4e1a214593",
+      "ticker": "ZLIST",
+      "fullName": "ZanoList"
+    },
+    {
+      "assetId": "250ffc070319aa4886db618c4a06a0e32180f666730d32558803f07e4e232ab6",
+      "ticker": "fUSDT",
+      "fullName": "Fake USD Token"
+    },
+    {
+      "assetId": "251ce1db1110f8ec8e595d3b60ea494114108f2e1d71f6794ff51ffd996ce847",
+      "ticker": "GXYG",
+      "fullName": "GalaxyGold"
+    },
+    {
+      "assetId": "252831bf8f13cdd39c97ef1796acccaa42852edf91825f9a9c45722ba5ad7b00",
+      "ticker": "MGVR",
+      "fullName": "MacGyver"
+    },
+    {
+      "assetId": "2530fe10242655842db22a47ae4873c94e179b09cc2dd82ab40ebd0c6a6564c3",
+      "ticker": "CAKE",
+      "fullName": "CAKE WALLET"
+    },
+    {
+      "assetId": "26ae7eeb1e90064d7b75841b78ca2b8e25c00f35e78188d9c0ebbe8ae8f3243c",
+      "ticker": "SABI",
+      "fullName": "Sabiswap"
+    },
+    {
+      "assetId": "276c41ef986ab9f66791f4fe27cc7d587e5d4867180a4c49a4822676682d8bd0",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "277764f8e60278440a946c88c1e41046c24370d65d51f65c9ffa80f436292acf",
+      "ticker": "CNO",
+      "fullName": "ChimNey"
+    },
+    {
+      "assetId": "279bab10f943f2eb6d0af5795b54d06168953fdfeb94820821b63b18df171b8f",
+      "ticker": "NEWZBT3",
+      "fullName": "newZBT"
+    },
+    {
+      "assetId": "27a59cdedb1bad158c630bdf30c20754cce9f41eda5be86b7ae90e4e4dc8147b",
+      "ticker": "FRDL",
+      "fullName": "Freedom RDL"
+    },
+    {
+      "assetId": "27b46cee06cc65449683f6970911bb2c743c74459a7749aed2cb0212036a15e2",
+      "ticker": "VIN",
+      "fullName": "SAVIN"
+    },
+    {
+      "assetId": "2890a0a4ef6869ad2abff2f9313c90356f9b19c5eb6991ee80d3c2b8d97df192",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "2921f05a1e6fe715df7a96fda0b5497ef01bffedd3e20bf602955f66cabaa505",
+      "ticker": "DRIP",
+      "fullName": "Drip"
+    },
+    {
+      "assetId": "29815a048f4c2a30173bf1e48eee387c837b062479e9e54464beb3bcde394b70",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "29d0f81d3990c0fd843f4b0d6515f994f5f6ac7b3b3a0be57331e0178f2f1a07",
+      "ticker": "LoVis",
+      "fullName": "#bad asset name 1a07#"
+    },
+    {
+      "assetId": "2a1c86e51b28d61e1ab66a672b9fd3c38a43cf428f336b2d90bdc90a4d6e9ab5",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 9ab5#"
+    },
+    {
+      "assetId": "2a39310d9c96f807507c0325fbb3c3b7a1657dba53dd5d42ce15b1b5f54f8cbf",
+      "ticker": "VAL",
+      "fullName": "Victorious Acknowledgment for Luchadores "
+    },
+    {
+      "assetId": "2a61f87369709c0ec5bbc7fd2e9179d8563109a315e5c6cf48ebca6c8132922c",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "2aba83afdc09cb17f894e3830b04352c073153a8cc6620923245df8291457a07",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "2b0139e56bc68bc8103ba75dde4774aa99cc1259a696d8a777e90bce9b0ac8fe",
+      "ticker": "BTC",
+      "fullName": "Ocean BTC"
+    },
+    {
+      "assetId": "2b176d1c39444fd003c3aeb52a95af99ea6e20e5782a1dc2f314914b058c1bd5",
+      "ticker": "GNFT",
+      "fullName": "GREG NFT UK ILLEAGLE?"
+    },
+    {
+      "assetId": "2b7b8375c8c7ae9bd82e1aab508eaa9d5db6b74e4498840819699daeec1559a9",
+      "ticker": "dBT",
+      "fullName": "davidBlanchet Token"
+    },
+    {
+      "assetId": "2b887a3521130683f20892602ff17a8b6b880bbb6fb82cb58de7781c410ac709",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "2c6b76df7d0efcafcdcca62081305969b68c67b0101f50ffe266c9aea338bbf1",
+      "ticker": "zano",
+      "fullName": "zano (native)"
+    },
+    {
+      "assetId": "2c80a216389e6fd86b92d1d8838be5cbacd761a33511fa333218ccfc361ee5eb",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "2cac029d4850464eff91828336ac06468737a19fbdd500cdabcc633db2fe0a2e",
+      "ticker": "FRDL2",
+      "fullName": "Freedom RDL2"
+    },
+    {
+      "assetId": "2cc52eeb24d0591735299bb80e744a8d7ea2ff218d8aacc7ade8001a5db3b4fe",
+      "ticker": "Onecoin",
+      "fullName": "Onecoin"
+    },
+    {
+      "assetId": "2cc7ccfa68e4dec6f37d6e7f1f13791c278246b3124719d7635f584bb2720afc",
+      "ticker": "CP",
+      "fullName": "Cid Pumpeador "
+    },
+    {
+      "assetId": "2ceb98b2d8e06d792efdb0e8b943286c03587ab3fb1dbb743df6b771db3e6c18",
+      "ticker": "PEPE",
+      "fullName": "Pepe"
+    },
+    {
+      "assetId": "2cfea304bcb42ad976fec1a2c86e11e5a06aa41f1a6a0fb7465c80fe235f4077",
+      "ticker": "SolHive",
+      "fullName": "Solipsist Hivemind"
+    },
+    {
+      "assetId": "2d43ad70c0a65d6c02bfd71c03735634ce9209ba72a1910269783751f298bccf",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "2d4dbc05d942ade7452310b9cd258f5999ef69f2514e1ae598cbaedb8f1d5675",
+      "ticker": "EDGE",
+      "fullName": "Get Edgy "
+    },
+    {
+      "assetId": "2dd6b81430140a9ca938d54f4368fd56b5fdf95840b6ae1d1065b35ead853cc4",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "2df115d377275e8a761ea5b2e1ac384d1f2efaefc7dc55434efbbb40ccaac548",
+      "ticker": "ZLTR",
+      "fullName": "Zano List Test Rice"
+    },
+    {
+      "assetId": "2e3eae0fac45caea5d6d72336910c7af0588cce44acf6ec27025463ad83baad1",
+      "ticker": "PCAP",
+      "fullName": "Pocap Token"
+    },
+    {
+      "assetId": "2e4a79bdf5fcdbe73f4a1ab1450b06f6a5b06f33bf100baa0c0f761b0e7ae482",
+      "ticker": "TGCToken",
+      "fullName": "The Greatness Clothing Token"
+    },
+    {
+      "assetId": "2f8573b3dba8b3d617d7d5ef1e649b4751b118a61be2ddfe276de80f12d0cbe4",
+      "ticker": "ZAI",
+      "fullName": "ZanoAI"
+    },
+    {
+      "assetId": "304f4ec79f1f42b6ed5a7c1e99f781f9abccce490454aa15c2ef60a3e10e2830",
+      "ticker": "BTCG",
+      "fullName": "BTC Great"
+    },
+    {
+      "assetId": "30684bcab44b23aba3c33ba05413d91505c28f82355be84d31f572947435ba12",
+      "ticker": "huy",
+      "fullName": "uhuy"
+    },
+    {
+      "assetId": "31271a9dfcbe070714f9ce8422b320df3db7b5b822ec91ab4ff0b15662f22c37",
+      "ticker": "ZDS",
+      "fullName": "Zano Diamonds"
+    },
+    {
+      "assetId": "314d5771c6becfa0c17a06fe2a7f25377da267ae9b405090f8677272255dbf5e",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name bf5e#"
+    },
+    {
+      "assetId": "31792ad4a837fd46d418216b6f7e071fd1c0906653662b1ed21383498401199b",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "317a5dfd8cc8a07cf9ea9ecbff7cae196930a62b1896e7386d7165799b2a29e4",
+      "ticker": "XETA",
+      "fullName": "XETA Clan"
+    },
+    {
+      "assetId": "319db760a98d292492d425a5b0c0c2001e48ef06900e5300e2415ebd7c2e14d8",
+      "ticker": "SuperCoin",
+      "fullName": "#bad asset name 14d8#"
+    },
+    {
+      "assetId": "31fc674d31ed9b325a57ceb629117fb84ff08bd3f24fc5216c3ef57b91f9bf73",
+      "ticker": "PARSA",
+      "fullName": "Parsa Confidential Token"
+    },
+    {
+      "assetId": "320d8a656534e13ecf8f1959eb798ce31920d734211dcc91996a26658f58b917",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name b917#"
+    },
+    {
+      "assetId": "331b05fa94b2eeabdbc29eb1954ac33a385b44cd327491d880a29b44a703107c",
+      "ticker": "BFC",
+      "fullName": "Biafra Republic Coin"
+    },
+    {
+      "assetId": "3330463f3db1c3f73538db2bf34172238c0dd21faa75a3dc7145ece84c0c282a",
+      "ticker": "PUP",
+      "fullName": "Puppy Dog"
+    },
+    {
+      "assetId": "338b6f3e53e5601dfbd2d5d9fe4db5436bd8d915acf52d1736df330b39954a47",
+      "ticker": "DX",
+      "fullName": "Daniel Dx"
+    },
+    {
+      "assetId": "33ead545197897abd1a56f8b42752dcb8b2c1017df921f9dde755384979b647c",
+      "ticker": "123",
+      "fullName": "123"
+    },
+    {
+      "assetId": "340a2f9a740e4c4ba07629ec8b54f3d3b248af3a552a02bc310ea43b630cfb03",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name fb03#"
+    },
+    {
+      "assetId": "3430aae486ee709860ccb388a1068286286d5ed965fa4eea06322f99090e0e2a",
+      "ticker": "RT",
+      "fullName": "Royaltee Uvie"
+    },
+    {
+      "assetId": "349e574b5a81b28bc5837007ce8d0c0c9a3f62d24f6d03a3b8cbf5db661f388a",
+      "ticker": "SHIELD",
+      "fullName": "SHEILD"
+    },
+    {
+      "assetId": "349f3649a5cd55c895bb3541bb93795b71d52d075de2a75ec8284514925c8aef",
+      "ticker": "MRV",
+      "fullName": "MarvinC"
+    },
+    {
+      "assetId": "34b01e731c2215ae9d1244e3a2f7a4e09569cce4b4273ee18286db41f98873a2",
+      "ticker": "BRIDGE",
+      "fullName": "BRIDGE"
+    },
+    {
+      "assetId": "350ed200fd1a16cb3fd6265274da20f19e96444005b3d604fcbd1b1420a5b99e",
+      "ticker": "MED",
+      "fullName": "Medusa"
+    },
+    {
+      "assetId": "3510f4fecc4103b25ca72bdb3c2275e338fed9016afd2245928079e0c63ef0a9",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name f0a9#"
+    },
+    {
+      "assetId": "35383c00e24ff40fb1962606f3a69ffacd3dfca3d7a240d2733ee2443435c17b",
+      "ticker": "TERST7",
+      "fullName": "#bad asset name c17b#"
+    },
+    {
+      "assetId": "358b06e9385eae24f90a0b0ae15acdcd937cbbc3d7f35216d8e5022ea8c66e4e",
+      "ticker": "CAP",
+      "fullName": "PROCAP Token"
+    },
+    {
+      "assetId": "3673d9efe80f7940b59535729af05a65bfaef0d66268f47150b522254f97579d",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "369f0fdb8abd04de435a6e645fa044605921156209b3e0122d75e86ebe0d0845",
+      "ticker": "YT",
+      "fullName": "YouTube"
+    },
+    {
+      "assetId": "36b85d5287bab6028920660a480e8eeb22d9d41a1938ab1244f1c2699fdf7951",
+      "ticker": "RAAD",
+      "fullName": "Raad"
+    },
+    {
+      "assetId": "3704bb81ff3bead1df5aadeca7686599cc6859d5f650b7caafbe60dc5aa6c193",
+      "ticker": "RACOIN",
+      "fullName": "RACOIN"
+    },
+    {
+      "assetId": "37133b7d769ab2e36b870ccff180cbec1cbf015b7b62361ac1646ffad730169e",
+      "ticker": "NITE",
+      "fullName": "Cryptonite"
+    },
+    {
+      "assetId": "372168bff0dffc2327f1d817198dabb1e56664e47313465c2a7a0d4fdf49d8c9",
+      "ticker": "impulse",
+      "fullName": "IMPULSE"
+    },
+    {
+      "assetId": "37590289c88c49bb83ee38b8caf938398b3e3bd3c914200bc88277b547e012d2",
+      "ticker": "Ticker",
+      "fullName": "Ohize Blessing Onyioza "
+    },
+    {
+      "assetId": "378ca1376dbaec3c9c7181555d301ddfbbd0ac58c3a0e67021ad19ab81d8b70c",
+      "ticker": "SKK",
+      "fullName": "Scandinavian e-Crown"
+    },
+    {
+      "assetId": "380701e1ba2df76f64b200c9ca4beda129353b7ade61c3033e93e1febc3bf042",
+      "ticker": "#BADASSET#",
+      "fullName": "Tengrism"
+    },
+    {
+      "assetId": "382086f4f3c749b20bfd3a6990c2ca7cf7c5cc0882155c0cbaef8effb6a09f42",
+      "ticker": "MUX",
+      "fullName": "MUXIC"
+    },
+    {
+      "assetId": "389c7617edc7d5e85150109fcca386f892348d8298786e54e7e89c97a77f0823",
+      "ticker": "SNN",
+      "fullName": "SweetestNaturalsbyNazzy"
+    },
+    {
+      "assetId": "38e1e901221b7cb223dc389570337c4850e1d5d9abf3ce7a2567679a8e73f5b4",
+      "ticker": "DAI",
+      "fullName": "Ocean DAI"
+    },
+    {
+      "assetId": "38e85e6e15120734fe5b0b2caf72366afc3db5bb21e6221c5a65c577e382e687",
+      "ticker": "Max",
+      "fullName": "Alpha Omega Max"
+    },
+    {
+      "assetId": "38ffd794259bef3e4e0e8e9f1cf5633cf2ca1deca784b669fb6f7d2d0e710add",
+      "ticker": "XRZ",
+      "fullName": "Rizano"
+    },
+    {
+      "assetId": "391bb176bb7097ba1279b568b8ba23957f8aa6313c3f45f31e4bbd73c167fd0f",
+      "ticker": "#BADASSET#",
+      "fullName": "Harold Bu"
+    },
+    {
+      "assetId": "39977d722f8eb0b3cf38d3936ff5f3683544ff5d303a08bd422030c1215f2798",
+      "ticker": "ESPI",
+      "fullName": "Electro Spiro"
+    },
+    {
+      "assetId": "39a5152c303bcbd952bfbfcd0bdc4fa12c50324f14105132ab9bd1a7aa4ed65d",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "3a31a573c7733814b09bc10acf4eaa01cc3e67ca692614666e9b4c21d38ae8c9",
+      "ticker": "skydoge",
+      "fullName": ""
+    },
+    {
+      "assetId": "3a69349c92dc22f884fc07f298832007aeab6af3a71b777764996105aabb7caf",
+      "ticker": "#BADASSET#",
+      "fullName": "Test nazar 2"
+    },
+    {
+      "assetId": "3a9f8882ffae49179163e3755a15e8fb867f2d32256b444872df9bc10b985359",
+      "ticker": "PHUC123",
+      "fullName": "PHUC token "
+    },
+    {
+      "assetId": "3acc063353e2879dacb96e48985513c8df3eb2ec99670243df0c8e563ba48f65",
+      "ticker": "RMD",
+      "fullName": "RobinMoodNFT"
+    },
+    {
+      "assetId": "3b3a4a9f2150d1a805fe08db4e0133f460f0064d63c71fcd4a567f275054023d",
+      "ticker": "92Q",
+      "fullName": "92Q"
+    },
+    {
+      "assetId": "3b7ff30cefd2a1a4cdba2ce2a69656e995d5ba6bbba122cf54d3ee73fd211fe0",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "3ba51555df8949df722d9c26b564ad8a318dfc7c50b5712fdd70d5bc4a6db638",
+      "ticker": "PRC",
+      "fullName": "PeerCoin"
+    },
+    {
+      "assetId": "3bcb6bc49454dd897674e08ba95fe6950428da6362604c3bd1d1aac0bcc0b1c8",
+      "ticker": "pc100",
+      "fullName": "peri coin"
+    },
+    {
+      "assetId": "3c45f57eac502ee37ec3141b3f989b3d311ac6f5f4ec7c5284f31071e1b4379d",
+      "ticker": "GVA",
+      "fullName": "Giveaway"
+    },
+    {
+      "assetId": "3c5abf74dd68a26bd0e51a610a8eb330c01216ca3b897b313827b2997121f954",
+      "ticker": "POne",
+      "fullName": "Privacy One"
+    },
+    {
+      "assetId": "3c6e799af377bfbf2ef795597e7c9a2015a7d7e39015c735d61ca55de5d546d0",
+      "ticker": "ZBTC",
+      "fullName": "BITZCOIN"
+    },
+    {
+      "assetId": "3c76834a0129173b58261026eee6b1c1de4cf120727d6bdaef376af85aff798a",
+      "ticker": "NTS",
+      "fullName": "nts"
+    },
+    {
+      "assetId": "3c96f3b81e5b7d2da360487b7574908e6993108f62ff2325cff6b6e349934bc7",
+      "ticker": "SDFgh",
+      "fullName": "SDF"
+    },
+    {
+      "assetId": "3cb9e999b23886bc253a70b388d4f3feeb27dc4e87d254d4c061667e52ad57dd",
+      "ticker": "MCT",
+      "fullName": "Martial Combat Tournament "
+    },
+    {
+      "assetId": "3ceddd499fa522b12bff815de8331837ba3ca7e49ef59b59d5e73dd4db35de2b",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "3d32d87a9626df8bb20c6990a91fb96e45d0be534b1e48e7fef232fd6ce9d573",
+      "ticker": "ZRW",
+      "fullName": "ZanoRewards"
+    },
+    {
+      "assetId": "3d4ec1940f93bcb057097a217cdecfd4b0c2254df9909e0bf27783b2ce11019c",
+      "ticker": "#BADASSET#",
+      "fullName": "Triconx"
+    },
+    {
+      "assetId": "3d4f6576ae964ebaae7b87a751f6c70b603335b2eb8cc6f88be7234dcaf5fe7c",
+      "ticker": "60B",
+      "fullName": "sixtyb"
+    },
+    {
+      "assetId": "3d5eab675c59e1ae0f85783d3a676dadcd312f34e3e695983d950a7e91e02cae",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "3d8094969b7a391245281772241d06b3fb909aba9a7ee8a9952a72aa88ac9ed6",
+      "ticker": "TESTING",
+      "fullName": "TESTING"
+    },
+    {
+      "assetId": "3db53609a400c09e2d0c33de880ea4547a30a15cea1a627f8f659b0f6ac96e99",
+      "ticker": "cat",
+      "fullName": "Dot"
+    },
+    {
+      "assetId": "3de9ad7243afa49e0ade6839e97a9f10a527c4958ece2fc9cb1b87a44032167d",
+      "ticker": "BCHX",
+      "fullName": "BCHX"
+    },
+    {
+      "assetId": "3df3121e58b73f52a06fd72d00e84ee5344d4b1a32155cf700e9fe8994a78a9d",
+      "ticker": "SB",
+      "fullName": "Satanic Black"
+    },
+    {
+      "assetId": "3e6348e60958ccbdd323f0cbeb48ae51584e20586df88e5ff6d6986f2c247dcd",
+      "ticker": "VC",
+      "fullName": "vc"
+    },
+    {
+      "assetId": "3f037922ae60dfd66b7c35977f7fc8b92face9f6305e341b90bcf2bd9978bf7e",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "3f0753ce258c4d0e9c5dbe7ada6d01d0ad0b951645732380d4340e9f46316167",
+      "ticker": "Bliss",
+      "fullName": "Bliss Verse"
+    },
+    {
+      "assetId": "3f860803e6d1eeea061afb4d40d2e014f5da5f3a70bcf2869bb4026e6b9c6fde",
+      "ticker": "MAGIC",
+      "fullName": "Magic"
+    },
+    {
+      "assetId": "3fec867fe62f1aa362d2906daa73e9a57aa7a88272ccbd1d88967c7679fd1da0",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "402533b2cf00d75b3015ca92923b8152840abc894fd0f18a1256818de0a898c1",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "4059be8b104f3af2b0fefc16680d8b071a2b5cb1a3f1222d6e70c68d0e5408c7",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "405dfbb4dc8694ae45e00a5dd87042f4931110bbfb4cebabd562ed8226a0afa4",
+      "ticker": "PI",
+      "fullName": "PiNetwork"
+    },
+    {
+      "assetId": "406f87f541f99d644123b5d4211d8b375e567746b63f091ad22f64363cf15410",
+      "ticker": "ZOID",
+      "fullName": "Zoid"
+    },
+    {
+      "assetId": "40c3440c4c09cdc71b1d443005235cdf246b9990bf8fdac62204fe8cb8030dcc",
+      "ticker": "CCT",
+      "fullName": "Columbia Class Token"
+    },
+    {
+      "assetId": "4138a08dc9d841d9ee890115661b2d555133d39c05e745fe958ed5ef54e57ee8",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "413f1d638e8a1b85da83e02473d25d41832f3c7b41c4169569af3047af20ca37",
+      "ticker": "RHYDIN",
+      "fullName": "RhyDin"
+    },
+    {
+      "assetId": "4163f3f325631796c36e586b8ce1ac97d5daef0dc3359163aa373665ba675317",
+      "ticker": "TNT",
+      "fullName": "Dynamite"
+    },
+    {
+      "assetId": "41717445b9f6611d89b4edbeb7ea1852d2580f8dbc9bd5f892f0e4a6c2740a4e",
+      "ticker": "STYX",
+      "fullName": "STYX"
+    },
+    {
+      "assetId": "417178c121abbd78c4b2d0c46f201b39d09cf391e3aa828b471dce16f1df53ac",
+      "ticker": "NKT",
+      "fullName": "NkToken"
+    },
+    {
+      "assetId": "417e3b5f8fa0bb6005d9ce412f58a2373b04fb60dac462e95d119389d91d6905",
+      "ticker": "CTC",
+      "fullName": "Cogent Trade Collateral"
+    },
+    {
+      "assetId": "41b12a87a859e4ac17c4855462eb02ea4085682e950c0da0869791aaba969053",
+      "ticker": "SHO",
+      "fullName": "Sir Honesty "
+    },
+    {
+      "assetId": "41cd32990e3e001f72993b248171d1c64c26174ac7401ff683977b5395b30bd1",
+      "ticker": "DP2",
+      "fullName": "DP2"
+    },
+    {
+      "assetId": "41eed07e101e1f1fbf20b3d4d5cc98d3ef5aa25119eb36d7e47f20cd14415f5c",
+      "ticker": "#BADASSET#",
+      "fullName": ""
+    },
+    {
+      "assetId": "4227101c1bf97a168f26ad78699c1ff6f954dcf31c21d82116e1533d0ac3c27c",
+      "ticker": "AHMAD",
+      "fullName": "Ahmad"
+    },
+    {
+      "assetId": "42a28d2628f8120719d5a954588a3f53dc44214025fecb9ed2824b3ad42483cb",
+      "ticker": "GMD",
+      "fullName": "Giant Meat Department"
+    },
+    {
+      "assetId": "42a2a2a3fc5028c08b11a5f67ad3c8f66a6ecfdb2e2e833243894d0977c56671",
+      "ticker": "#BADASSET#",
+      "fullName": "Piotta"
+    },
+    {
+      "assetId": "42a983b2946588196a7448f5ed33565a8c611c72ee54f0bef634c499f31d582d",
+      "ticker": "TGCToken",
+      "fullName": "The Greatness Clothing Token"
+    },
+    {
+      "assetId": "430cadc9650319f78b44755be61eb076bd1d1f0855a02f8f4e56f1836b543b29",
+      "ticker": "UV",
+      "fullName": "Umbra Victus"
+    },
+    {
+      "assetId": "43a61387e550c89f4b6a857d7d91ce7e2164f5827cf38e710edb3359712ee065",
+      "ticker": "USDTEST",
+      "fullName": "USD Test Token"
+    },
+    {
+      "assetId": "43b1f6fe74d2032500f99cd048d116000168f6dece91ce676c385b3d2e31a410",
+      "ticker": "APR",
+      "fullName": "ApolloRobotics"
+    },
+    {
+      "assetId": "446c395bfba675e4dfffe7d1e832844d92c7beda685540035eb4ffa0854097f3",
+      "ticker": "testr",
+      "fullName": "test token"
+    },
+    {
+      "assetId": "449116d2e77819c301ca82591917af4a7e23b51022064c57678465f9a96b0c21",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "44de72e271a13fd0eefd38b31a90a5dda1d66e8925b61124d51807b651cb0472",
+      "ticker": "rgdfg",
+      "fullName": "retert1"
+    },
+    {
+      "assetId": "44ead250613242fd3487ee1102915c2a46615d7dabeea9baa9f102455b8ca69f",
+      "ticker": "ZPEPE",
+      "fullName": "Zano Pepe"
+    },
+    {
+      "assetId": "450d62b1cda9200d09dd27c137f9f7f5cd3163049809f3aa42920fb8ded0356b",
+      "ticker": "XXXX",
+      "fullName": "STEALTH"
+    },
+    {
+      "assetId": "452a061d43532b1e14b2bac988aa280636c11fbc4e402194f358f0b429c1a379",
+      "ticker": "SATS",
+      "fullName": "Satoshi "
+    },
+    {
+      "assetId": "46af39c99ba773249405f607b11bf7e221c1f4c7d8fd256689c4d1e9bb1a4d69",
+      "ticker": "ZOGX",
+      "fullName": "Zano Original Guardians Exclusive"
+    },
+    {
+      "assetId": "46b08faea306eb8a4c377a765d30fc7328898acf9702a57dad950ad667074619",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "470126ffc4e021b915fcb7f538375d44319943d3ea0a7b9759484466e5f9e832",
+      "ticker": "fofan",
+      "fullName": "fofan"
+    },
+    {
+      "assetId": "473b4a10e3b7df91ebe00acea7f1a2a3dfc971c2b36dc36cdca8088beaa02115",
+      "ticker": "QTC",
+      "fullName": "QuantumCoin"
+    },
+    {
+      "assetId": "475c0e5682efa93dc86b7b67ed1777fc75f30d3bb9899e10e92c2767300ec6ec",
+      "ticker": "Spk",
+      "fullName": "Muhammed jido"
+    },
+    {
+      "assetId": "47b9ff0088975f72eee024278cfe5faf10fe7185b2625a1e56ea2810646bc201",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "4834a52ad70448e5be45710e05a27f4e9089a9a59438ea1da6603e4bdc6821aa",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "48457848be653a300be5d07ce9454997f68673bacad5f36de43eafafbe5684bb",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "4850a74ac3ade8ae8cd246d8bb6fc0516a6806bddf98efbaba9fc4e0e16c0aa3",
+      "ticker": "TBL",
+      "fullName": "Turn Based Logic"
+    },
+    {
+      "assetId": "4856e544815e3d8758934072957a803cac8fac28b7fe8c3ab3efeb722b5f82d5",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 82d5#"
+    },
+    {
+      "assetId": "485896085eefd15b767e6f91697ab7c1fcb6aa7d42d37d59ffb1a05e93a8fa50",
+      "ticker": "TEST5",
+      "fullName": "test"
+    },
+    {
+      "assetId": "4861b9a28173dccbb85bff650d5d2b3951419b3ce0bd4fdd02538ca491da3e66",
+      "ticker": "RDN",
+      "fullName": "RhyDin "
+    },
+    {
+      "assetId": "4893f9672ae1202135fd3c6d71b06a988107350fa49e621c3931e1317a1a72c4",
+      "ticker": "ENBRYPTED",
+      "fullName": "Enbrypted"
+    },
+    {
+      "assetId": "49107491e784996770e97b80eda084562ebb1c4f6fd886f1a988719977678945",
+      "ticker": "Agsup",
+      "fullName": "Agorist Nexus support tokens"
+    },
+    {
+      "assetId": "491f65447f17c59f35f37e2e8f4f80979b512a004e5695f2bf898e2ac6b12859",
+      "ticker": "ZPH",
+      "fullName": "ZaphCrest"
+    },
+    {
+      "assetId": "49208d04128f24a21c1d25a1c7828eb17b2314c2f4aa63c904226aef693f3220",
+      "ticker": "#BADASSET#",
+      "fullName": "eterwe"
+    },
+    {
+      "assetId": "4978c4ad93140ab0c5883d6f4748e228b4937948fa1e5a70886fc68b1bf83394",
+      "ticker": "PREPPER",
+      "fullName": "PREPPER"
+    },
+    {
+      "assetId": "49d0fb0d4b3c02ff918be37097dfc91899d76f9eeb4b581ccde1ec508d903bde",
+      "ticker": "#BADASSET#",
+      "fullName": ""
+    },
+    {
+      "assetId": "4a28143d14f0cb563faccbce0633f99cbd973ed93a581eaee17ac34f9b4e4bf5",
+      "ticker": "GOPR",
+      "fullName": "Gopr"
+    },
+    {
+      "assetId": "4a5f046ad503d67a22d2713c18fbbeb8375862f54e82f279f9a9b4c6316a63f7",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 63f7#"
+    },
+    {
+      "assetId": "4bca736743f99cad78e7999bdae7b2241c0c2776ba1ec7c927c6d5a4c7983711",
+      "ticker": "Pug",
+      "fullName": "Pug"
+    },
+    {
+      "assetId": "4c2fe62e59a77fac3fb1c9c4c522a7383148765332f6724e3447474bf9df21e5",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "4c5dbc804d625c846980108fb7ce9750a4ab03ff5642ce018ad9e062f80478da",
+      "ticker": "12345",
+      "fullName": "12345"
+    },
+    {
+      "assetId": "4c960f59bb86b796a4c3769466deb64d29f66d1bf35cc6d41a498d17f5881841",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "4cc21fd9c77acbe89f1147211e052728ce613d7bafb85b1307822a5db8253c20",
+      "ticker": "inst",
+      "fullName": "Instant"
+    },
+    {
+      "assetId": "4ccf076d51d0fdf39dcc1985728fcae7cf1c5be9bb8b3475ac0f099bbfaa3921",
+      "ticker": "KWABBUS",
+      "fullName": "Kwabbus Coin"
+    },
+    {
+      "assetId": "4d1a86577e30ecffe49d9ea83aa474f09698fd3f6ed57bb2123b825af286fd2c",
+      "ticker": "USDT",
+      "fullName": "Ocean USDT"
+    },
+    {
+      "assetId": "4d2abd2b8270ce706ef57356574b5eea9bbe27ff2419869638b70bfbd7347cf1",
+      "ticker": "BAT",
+      "fullName": "BATMAN"
+    },
+    {
+      "assetId": "4d9bb4b10fe0ed89d8e875d2395d74d83114fb718a812800f371222b58b46ea5",
+      "ticker": "GOLD",
+      "fullName": "Real Digital Gold "
+    },
+    {
+      "assetId": "4ebf3591ec420776a98f0b41827f22f9e94743f120a569710d9ceb1f8f19f5ca",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name f5ca#"
+    },
+    {
+      "assetId": "4f22577096146460ecc5804cfb73f4ffd69d8d0710444433b1f50a1fd889b12e",
+      "ticker": "Obr",
+      "fullName": "Orbies "
+    },
+    {
+      "assetId": "4f28d1af567960e041f596f46230e2f482fdf9bb95ee07f27b0c35ed34ccb501",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "4f87d6095233c2c892c024f5021262f75d0cc26d8a2236b4d87e12a230d328e7",
+      "ticker": "czv",
+      "fullName": "crvena zvezda "
+    },
+    {
+      "assetId": "5011798aa630b24118f81f206e71ec3d2b2afbbbbe347338c61217de7e7c5876",
+      "ticker": "DC4",
+      "fullName": "DecP4"
+    },
+    {
+      "assetId": "501c5f005b61d558e28ab795c5170f5bf184eedf715e1bec870888ce13668ca0",
+      "ticker": "VB",
+      "fullName": "VBvb"
+    },
+    {
+      "assetId": "50236b7c15305c2ad5e58a7fe030c04a2524e218da8a81a7ef4305216215c120",
+      "ticker": "21",
+      "fullName": "2323"
+    },
+    {
+      "assetId": "5040a5befa7b1a044e8cc0c2c081f5be3ab0f78c0f4e5c6cad8f005fe7c89422",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "508e666e674a6d5d33125cd82f0e1c8a899902eadf468929908ccae0cce1b1a8",
+      "ticker": "DP8",
+      "fullName": "#bad asset name b1a8#"
+    },
+    {
+      "assetId": "50b63074afb752cd5771ca43f9398b2fd2acca0651254e1180077893bb32f3ac",
+      "ticker": "MMANU",
+      "fullName": "Manual Made Asset Network Unit"
+    },
+    {
+      "assetId": "5129ea3aa18069441e6548667685e7b6ae6022aa364d106315d16e80cecedf63",
+      "ticker": "Zh",
+      "fullName": "Zainab Haruna"
+    },
+    {
+      "assetId": "512eb49102dfb8b94316a19a556351357c067b03fbf8e74db9a01b22dc0138ac",
+      "ticker": "unPit",
+      "fullName": "Piotta"
+    },
+    {
+      "assetId": "5167846b33821867e4be6ac1aa3701ebb05dfec0c816e64a4f58b725f602d758",
+      "ticker": "unPit",
+      "fullName": "Piotta "
+    },
+    {
+      "assetId": "5197251f5c09409e8c5b46bb740b9449b7373e43a2d5d5924307ac05a9ea6cfb",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "51e01fb83557e439d01ff533080ae9cd9b65fed3b9034ad16ec0ec7fa21918dc",
+      "ticker": "BANDIT",
+      "fullName": "BANDIT"
+    },
+    {
+      "assetId": "51e18cab260b764b396768c75bf3d2ea0606eda0e6e8ab473449f8c61bff3398",
+      "ticker": "BG",
+      "fullName": "BubbleGum"
+    },
+    {
+      "assetId": "5234e6f926563b1ba7f24a1dfb4ef94de43f936e62feadf28bf9ec7437768c52",
+      "ticker": "DHC",
+      "fullName": "DHC"
+    },
+    {
+      "assetId": "524950a402ef2d33bf1a46669bc7f12baaf1804e121e8eac48867006884b1f6f",
+      "ticker": "SMS",
+      "fullName": "Samosa"
+    },
+    {
+      "assetId": "5268e0f18e62bca506a0f4dd2faf9d22eee2343e1cc69e25c9ead1a6ba08abc2",
+      "ticker": "SBT",
+      "fullName": "Silentbyte"
+    },
+    {
+      "assetId": "52b07c5e17172398b0c9ba6e544b9da763c1c465f4e0b52f8923c87bce3ad012",
+      "ticker": "LOLDONGS",
+      "fullName": "LOLDONGS Confidential"
+    },
+    {
+      "assetId": "52ebd6ef5ed96e10e11bc9a5127c9533ac0cf16500975ada8f47509cb2eb2de1",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "53509863c4e55d4eb0ad7ea4514d23be3455f25eb25c16e0371ee8706b95baf9",
+      "ticker": "TNX",
+      "fullName": "Tensions"
+    },
+    {
+      "assetId": "5389de9f202e6194a79c8d0da035e1137b4fb4379e51735f338b7366cc75814f",
+      "ticker": "ZBTT",
+      "fullName": "ZBTT"
+    },
+    {
+      "assetId": "5390f00b29e3f7d27394950aa71b29c818a9c9bad936ed30885074982d70ef19",
+      "ticker": "ETHX",
+      "fullName": "ETHX"
+    },
+    {
+      "assetId": "53b77589bbff9c0c40af04ca4030a009ec1ba415e3e5a8a03311d5f3531826a6",
+      "ticker": "ZTT",
+      "fullName": "Zano Test Token"
+    },
+    {
+      "assetId": "5426db49425115bc0f52edcc78a5386ffde47d5e3060586876d1f6c8dedafc43",
+      "ticker": "Max",
+      "fullName": "Maxi"
+    },
+    {
+      "assetId": "5454f8ce8856940afd156f12bdf6408cfe9bf41961777cd9442675e93c78ee97",
+      "ticker": "cUSDC",
+      "fullName": "Confidential USDC"
+    },
+    {
+      "assetId": "5457b0e1c76382673981064db4f318c8805b47f952dda4276f80719803542370",
+      "ticker": "NCC",
+      "fullName": "NICK COLEMAN COIN "
+    },
+    {
+      "assetId": "5498dd3b1436ae8cac794a2f152853bd6b50aa1adc189b4da629b03a7fa6747b",
+      "ticker": "ALLEN",
+      "fullName": "Allen Crypto"
+    },
+    {
+      "assetId": "549e09b5f330f8b6943e80431239ebd0fe2a0bd822068b6856e04ba9e6e8bb35",
+      "ticker": "MDMV",
+      "fullName": "MDM Ventures"
+    },
+    {
+      "assetId": "54b7255f3986bc0965a2bcfb7a93d1d4bb852293ccc98da10a27b339dcd06ce5",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "54bdbaafe37ef140795061b38e58d89a9bca2fa68251bf07d98baf27bdbc4048",
+      "ticker": "fMCD",
+      "fullName": "Fake Mallorca Dollar"
+    },
+    {
+      "assetId": "54be096f2443404350d6385af97e49afbb53d5870d17a7aab74669cd284a2033",
+      "ticker": "ZHEGS",
+      "fullName": "ZHegsCoin"
+    },
+    {
+      "assetId": "55a8e0a730b133fb83915ba0e4335a680ae9d07a99642b17774460560f3b003d",
+      "ticker": "BANDIT",
+      "fullName": "BANDIT"
+    },
+    {
+      "assetId": "55ce1ab132bee36668c12a90d412bc392776e34752b46650e20dd471268c003e",
+      "ticker": "ETF",
+      "fullName": "End The Fed"
+    },
+    {
+      "assetId": "55dbb1dd306ad28f7179bd0fc4536989993858b5b93ac3ff1a1b6599895d26fb",
+      "ticker": "TITS",
+      "fullName": "TITS"
+    },
+    {
+      "assetId": "565ee606342bfd31860bf601f12a50a7c3d3b7b8690c345c5023415b530eb544",
+      "ticker": "CT1",
+      "fullName": "LAUTARO LAPIN"
+    },
+    {
+      "assetId": "56bb4815d5def7f2c336672d011e2b8da257ceb796ab361bc86d93b95421c160",
+      "ticker": "DEEK",
+      "fullName": "Deekins"
+    },
+    {
+      "assetId": "574fa681d9923af4263eca5f06f89fa92795c53cb97b9999a9c1d47835ef1c2e",
+      "ticker": "BTCZ",
+      "fullName": "BITCOINZANO"
+    },
+    {
+      "assetId": "57d418677cd26dfc1ef09d6426188f6926029973155b5b8b97b3780399e12e27",
+      "ticker": "SNS",
+      "fullName": "SNS"
+    },
+    {
+      "assetId": "57f9c3d08d7fe41c0dc1283fa3801661204a30c2bf24d0e49d53c01494ec54b9",
+      "ticker": "ATA",
+      "fullName": "Another Test Asset"
+    },
+    {
+      "assetId": "581fcd6d6253c1968184bfdc3321342255fc0079acbdbc5f1fdb84156ecaa8d4",
+      "ticker": "MAC",
+      "fullName": "MAcoin"
+    },
+    {
+      "assetId": "5893d41ec4569d564bc87f2f64b32313210f409f6d0f873d124366e97e817fd0",
+      "ticker": "XTN",
+      "fullName": "Tension"
+    },
+    {
+      "assetId": "589c8bff45a7d4130088ec199c0e8d5ba4dae8f112d8ce90a347449644871849",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "589e63a98cd30c3fd4c6b5fd202851d2672d44a4409c39eac7c1cc1411cf09d3",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "58dd43b68e34104cb601b08c7568e58da1b193a45d9eba2857af23996dda08d4",
+      "ticker": "VP",
+      "fullName": "VePiras"
+    },
+    {
+      "assetId": "591a022293a857527c0ff09a976f2f61d113f7037ce03290712502e0a8a419b8",
+      "ticker": "ZBTTT",
+      "fullName": "ZBTTT"
+    },
+    {
+      "assetId": "592adcabfd2bd35bbfaaff491446120274fd40f86185011e0bb27be8841350c6",
+      "ticker": "zANON",
+      "fullName": "John Johnson"
+    },
+    {
+      "assetId": "5955ae1c2071752cf6416f9dd84590676ea7941dd0a2d13e2d10a6d8ec85811a",
+      "ticker": "PPPooPoo",
+      "fullName": "PeePeePooPoo"
+    },
+    {
+      "assetId": "595b22ea47f1509ae01de18c872b01a3bdfbcfcf24d16c77d6053d7ebd39c0e0",
+      "ticker": "ZZZZZ12",
+      "fullName": "ZZZZZ123"
+    },
+    {
+      "assetId": "59b31f71c49bdb2b129d3ae2adab67454c945074a332b92ba3d266761de44562",
+      "ticker": "ZOCA",
+      "fullName": "Zanocaine"
+    },
+    {
+      "assetId": "59ba9a8d8ba1ecac6288fa28ea3d3b39dc4055bce02b7022af5e5da857a8d19c",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "59d73bc5b6869156b9abbb921d430983d3c25478e647ea714202b44934003de5",
+      "ticker": "AFG",
+      "fullName": "Afghanistan "
+    },
+    {
+      "assetId": "5a07e9442438a9b4ba7474972e054a938fcb9df1b4a85d89c36c958d51e5c1cb",
+      "ticker": "COOKIES",
+      "fullName": "Chocolate Chip Cookies"
+    },
+    {
+      "assetId": "5a1423812690f017a6b4a2a6b1a68a32a2700f17477998ef67608807ae189334",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "5a375d55eee1b5f8e0f9ad66cd4509a2b059af83fb23b822ce30c76ad138e5d6",
+      "ticker": "SATORI",
+      "fullName": "Satori Network"
+    },
+    {
+      "assetId": "5a7385a1b456105f96db272b1486f3d2a2a34521958a50bebc4c2e0b8030e72a",
+      "ticker": "ICS",
+      "fullName": "Ice Crystals"
+    },
+    {
+      "assetId": "5bb916df32114b828f1135707163fb4a4b665a2057dc7bb0ebf12de87a271f3d",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "5bbfbe7934b400bbf34fe1d892cba1d7e3c07ef64cbdf4f872f9d44152aa72e5",
+      "ticker": "efdswef",
+      "fullName": "rrewrew"
+    },
+    {
+      "assetId": "5c01ba7c31aafaa6107fee6ac792b5ac4cb8743152353dcdb9800ca481ed5548",
+      "ticker": "DGC",
+      "fullName": "DigiCash"
+    },
+    {
+      "assetId": "5c73106305188d19da2fbe08fa71d450586e1f2348e226e01ac04cb0e7405bc0",
+      "ticker": "TT",
+      "fullName": "Test Token "
+    },
+    {
+      "assetId": "5c8a2e013559b390f5ffc9f3e7d44c68ad3bbb9834bbffa9f70c8537abd594a1",
+      "ticker": "ZNOOP",
+      "fullName": "znoop zoggy zog token"
+    },
+    {
+      "assetId": "5c96064cd1ce773a4455e264c26c2c49b473a678a5e02d0f331a78e73477855c",
+      "ticker": "RG",
+      "fullName": "Regenerate"
+    },
+    {
+      "assetId": "5cb4eccebd71ce09b0e007cf15d3cc17b74b938399e4018fb4b96d7a0556b993",
+      "ticker": "ZT",
+      "fullName": "Zano Tacos Inc"
+    },
+    {
+      "assetId": "5cef67b218b747e57611fe80af2270747f61c8ecda514e32a1ed6e5e2bc42d29",
+      "ticker": "GDz",
+      "fullName": "Trustless Union Gold Dollar"
+    },
+    {
+      "assetId": "5d485616ed6eb33b06e41f826f5e1cb30ee567d2b736ae7ca94c0a169a55ea05",
+      "ticker": "DP10",
+      "fullName": "#bad asset name ea05#"
+    },
+    {
+      "assetId": "5d557892a0e67c30783ef8f29e8abc523e26e4038e1823cbb0cb4a5894ccfb3f",
+      "ticker": "AND8",
+      "fullName": "Andrew token 8"
+    },
+    {
+      "assetId": "5d6cbfa5cf64a10866de753dffb0d30130868ac1bf47c5e3b6d2efefd07aaa26",
+      "ticker": "#BADASSET#",
+      "fullName": "Burner"
+    },
+    {
+      "assetId": "5d7dd01755a909e226af33445ae33fe17b4e8d685a736a24061c09d364cfa1f3",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "5dbc9c0de3f6ceafb03a4823709f58eba0e0d0dba3ceaa449ad3e39c9b5ee4d8",
+      "ticker": "ZDA",
+      "fullName": "Carzano "
+    },
+    {
+      "assetId": "5dfa525a60a8a955b084caa8016b2a8b15f0685cebeb47443343d37663c511ba",
+      "ticker": "ANE",
+      "fullName": "Ayenee"
+    },
+    {
+      "assetId": "5e0737d4566a54d361e6d3c72041b2b6857dd14598af56a9373d34326202083a",
+      "ticker": "Oyook",
+      "fullName": "Oyok"
+    },
+    {
+      "assetId": "5e3ed01d854e8235f3a25dc58102be89766317776050738f9c554d63dfe0749a",
+      "ticker": "SPE",
+      "fullName": "Silent Pepe"
+    },
+    {
+      "assetId": "5e3f826bfcfbfb998808feece6b2f516c0af4b1b72b0fc5d0a968576a6f28712",
+      "ticker": "ZLTT",
+      "fullName": "Zano List Test Token"
+    },
+    {
+      "assetId": "5e8d5e8f0f7833c4c13de312fa9f59b3345279273ecaa45e0c213554d38d8757",
+      "ticker": "ENDTHEFED",
+      "fullName": "ENDTHEFED"
+    },
+    {
+      "assetId": "5eb82de61b63f2a97b41eb8e9b5f075c2b02e9dae46c634c3b52ac549515e339",
+      "ticker": "XMR",
+      "fullName": "Monero"
+    },
+    {
+      "assetId": "5f125e526ffe9803d4a85f17649ff8b02a724470068c660e5e670155cea31354",
+      "ticker": "KONKOIN",
+      "fullName": "Konkin Coin"
+    },
+    {
+      "assetId": "5f1b29fc7064dcea0740a4c0ae4044414ffc8c38482a91311c1e01b9877b6530",
+      "ticker": "PLNDR",
+      "fullName": "Plunder"
+    },
+    {
+      "assetId": "5f766027025007c104461045933c595cca8dbfa02cf1f1ebe2615d02187d146b",
+      "ticker": "WTF",
+      "fullName": "What the fuck"
+    },
+    {
+      "assetId": "5fc1c66e9dd04fda5d16297b7be830be19ddb29ac092136fac4058f1be9244cc",
+      "ticker": "AMC",
+      "fullName": "AM coin "
+    },
+    {
+      "assetId": "5fcd1e3d495a3bd3fbfe7409c53cf7908fce3a969f43f7ab660e0b43e12ca1bf",
+      "ticker": "TEST2",
+      "fullName": "1111"
+    },
+    {
+      "assetId": "600bedb3f38373e58e75f5d6d9c37465cb7df2b993f9a9e2a55b2c58a55d3b8e",
+      "ticker": "mango",
+      "fullName": "MANGO"
+    },
+    {
+      "assetId": "6016eba794ce19df53b33a8f98fd0c1ed98c8fa092a84de2274bd5334bbde2db",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "6079ab3fca0208f2ca9adacdc7c633568d436c63391cd9883b258bd91075fadd",
+      "ticker": "FDT",
+      "fullName": "Freedom Dollar Test (Trade me at trade.zano.org)"
+    },
+    {
+      "assetId": "60b1765e89a842cefb9d0f6d1673e986adfdaddc48b0dbbb9087899500bb5d38",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "60b2dbb01da9953872b5367255ea2f0db6209d85712f77a3adaeb2c272c91b5c",
+      "ticker": "ZANE",
+      "fullName": "ZANE-ESCROW"
+    },
+    {
+      "assetId": "6126e65cb3b936ab3a039b3f2d352961d69d6c1b1315e95aa7c627367a532b5e",
+      "ticker": "usdt",
+      "fullName": "usdt"
+    },
+    {
+      "assetId": "613fbdb935a26a1c85fcbeb65f82b2b9d308b8483af07e980c03cf1154543eaf",
+      "ticker": "QN",
+      "fullName": "Quantum Nature"
+    },
+    {
+      "assetId": "61e804c0ff4e16227138917b91b898a5ac9ab05152411f4dbb14f5b48e02c0d2",
+      "ticker": "IOS",
+      "fullName": "IOS"
+    },
+    {
+      "assetId": "62096b47b648429a43a3f916f967f3135fe6ef92eaa19559da3c3f8d9d3c0cb5",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 0cb5#"
+    },
+    {
+      "assetId": "6241190cc235b37376f9d30732ef2b4ee2754383717aa156fc750d6fd5960d91",
+      "ticker": "frdm",
+      "fullName": "FredomToken"
+    },
+    {
+      "assetId": "62af1a9e6a71cef7078e0a674d36cfd8a52e22404406059979b07a43b8df53d0",
+      "ticker": "Dier",
+      "fullName": "Bondier"
+    },
+    {
+      "assetId": "62f0ceae63f227ade6b46cfed818cb1c2aa3406ed876a558de3f05ea1be5babf",
+      "ticker": "MUD",
+      "fullName": "MudCoin "
+    },
+    {
+      "assetId": "633193b14f9a6d2c17d5a1de742f438305abd105c859081624f9643b7e42946a",
+      "ticker": "HC",
+      "fullName": "HappyCoin"
+    },
+    {
+      "assetId": "63b878360c9bf5e2b0ed9f0c56b8a1c73f201a158b2fe377486de2ea949f213c",
+      "ticker": "#BADASSET#",
+      "fullName": "Hello"
+    },
+    {
+      "assetId": "63d4c17e2d408ba44213b62751c3213310f952df2a28cdfcaee7b2c6df948d16",
+      "ticker": "unPit",
+      "fullName": "Piotta"
+    },
+    {
+      "assetId": "63e058c82e2af25be85c043f4c4474f9b5701b2437bb95ea38b82742ef4ebb5b",
+      "ticker": "AND5",
+      "fullName": "Andrew token 5"
+    },
+    {
+      "assetId": "63f62284cf56bc86f777e16d5b58515863a0fbf4d5c8233190229ddb2a144af4",
+      "ticker": "Reo",
+      "fullName": "Reo Test Token"
+    },
+    {
+      "assetId": "6465c95c3098459d74bc5baa09032a93b4b601920c7e30cdb078b2d1fde2632c",
+      "ticker": "GPU",
+      "fullName": "Graphics Processing Unit"
+    },
+    {
+      "assetId": "64bd86d0f9707043d8e06e5623db7143de765aacf63b330d338c23744c66a6fe",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "64cadcbd2b3297fda4bf8dcad3a562350115e1a848773d01cab235d78543d3da",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name d3da#"
+    },
+    {
+      "assetId": "64e363d9cf399f47a6836ca191ce395728fbc85ffe5ec8e2462476cf888a1ef2",
+      "ticker": "Porcfest",
+      "fullName": "Porcfest token"
+    },
+    {
+      "assetId": "64e93dbbeb8150daffe3dce9d5487cf6d9f94e1e1d98da410e56d79de44b3944",
+      "ticker": "HiddenCoin",
+      "fullName": "HiddenCoin"
+    },
+    {
+      "assetId": "64ef0d2078dc70f53a69ac4416fc6fd85e4043b74e5f3ac26b3f04a02db4c259",
+      "ticker": "KGTK",
+      "fullName": "KGT Test Token"
+    },
+    {
+      "assetId": "65b3bc549c8bc2c773781d5436f25f7af84644e61baaabd675d9867b007d17b4",
+      "ticker": "SOLX",
+      "fullName": "SOLX"
+    },
+    {
+      "assetId": "66139348927ff6ee104f7286552a6df0377e5da130abb0cb51e3315a9700c14c",
+      "ticker": "NEWZBT4",
+      "fullName": "newZBT4"
+    },
+    {
+      "assetId": "665ff71480c7e2698184198c1a5719793d09ab63fc27d7d9c0f057b638e6e14b",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "66e0a3a1080740a0fb4f14cf924fda8c3440895655537952fb24761cf5dd6a57",
+      "ticker": "TSR",
+      "fullName": "The Storm Reborn"
+    },
+    {
+      "assetId": "675d350b0734c84a68e42778891613d64dbae35314889dbbdee75f6d1c7e8c3c",
+      "ticker": "AssangeFree",
+      "fullName": "Julian Assange Free NFT"
+    },
+    {
+      "assetId": "677925daa03d213210ff4b45e3e28b444c447b7eb76caff0f09d3def63305070",
+      "ticker": "ZANOAI",
+      "fullName": "ZANO AI"
+    },
+    {
+      "assetId": "677cec8ca2a336d5aa86b4aff53191608a82dbb60c920487486d5fb6559142af",
+      "ticker": "BCOIN",
+      "fullName": "Biricoinmidedi"
+    },
+    {
+      "assetId": "689d1e7cae772d2c4fb4d058cef0a030cd7a5edc1d01dda441072cf3d89ca073",
+      "ticker": "SCAR",
+      "fullName": "Scar Clan"
+    },
+    {
+      "assetId": "68e0f456050ffae0d0eb9258f460d6adba42cbb550971788fb552fe36465dab0",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "68e6f5f8575f492b9c0922de4925a191ce9a6b7e38c0a82b551cb5fd92962786",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "6915a56eeeb13d3dce0c758b2bc1a3ef74afcfff44cba4e8326fb4f4bbe953bc",
+      "ticker": "GC",
+      "fullName": "Grand Central"
+    },
+    {
+      "assetId": "692425fb1496c48e811b8b5b78a091f22c7bdad6ec771db882a05981d234785f",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "692f6f535a429f5ad8ac6cd2f261ad9036c029934c1031dc92310890bb7ba79e",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "69471c0a9661c8dc3c674adb975983883fedd89a00d52803daaf72f5a6e38152",
+      "ticker": "#BADASSET#",
+      "fullName": "Assange Free NFT"
+    },
+    {
+      "assetId": "6978b6c0469e240f83ee06e3cfb6c8133dd09170524302b82428f27d19134d43",
+      "ticker": "MOT",
+      "fullName": "Men On Tech"
+    },
+    {
+      "assetId": "698390f50f1bd6340ffcc640c441885b0c5f1b33f652cf028305dd977a97c4ca",
+      "ticker": "EFL",
+      "fullName": "eGulden"
+    },
+    {
+      "assetId": "699eb0916faadf56a57da85676c74623ebd72614e9d00169bce33c00f8f1763d",
+      "ticker": "FAFO",
+      "fullName": "FAFO"
+    },
+    {
+      "assetId": "69bb69c47aad821dcfd3d984b2a76b3aa0b31ea5070198221793d4a437e291de",
+      "ticker": "fUSD",
+      "fullName": "Freedom Dollar"
+    },
+    {
+      "assetId": "69c8585f020b57268c0f0ff4b4ff423284c6f0fe5ed386231881f1a76c690691",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "69ddd3acc65777826802976c791e9b5a38732658d5169895705bdc33db7a7428",
+      "ticker": "RSA",
+      "fullName": "RSA"
+    },
+    {
+      "assetId": "6a39ca8179401fc73e06f660c8e891b705d6defe7110fabc2ea7dc2fb3595fb4",
+      "ticker": "DP4",
+      "fullName": "#bad asset name 5fb4#"
+    },
+    {
+      "assetId": "6aa742fefa4b376b99a96c2380f8bb597832b4813f11f6dd500c47d082603efa",
+      "ticker": "OBSC",
+      "fullName": "test"
+    },
+    {
+      "assetId": "6ab096095516c17aac19b17a5a4e81982955257ef9b036b783dabc11067f990c",
+      "ticker": "CPC",
+      "fullName": "CypherPunkCulture Token"
+    },
+    {
+      "assetId": "6ac0af1531467aae68bdf3d65488e425dba8bebc4b9800de12113312558624c4",
+      "ticker": "FCK",
+      "fullName": "Fucking Crypto Kotiki"
+    },
+    {
+      "assetId": "6af29da2f2c4fd779f0a9f260ccf8631d8e4dcd362bd4cec15f6af02b7042263",
+      "ticker": "DLG",
+      "fullName": "Deluge"
+    },
+    {
+      "assetId": "6b721e2f92d0ad64cae50ab3ada9752cfbd27892e461aaf58629a7a93b32de80",
+      "ticker": "Zinu",
+      "fullName": "Zano inu"
+    },
+    {
+      "assetId": "6b8375a1f8904431f1c0ce4f7129ddc9894a62de7d9d1a5b71b49755fc699f4b",
+      "ticker": "EAT",
+      "fullName": "Eat The Cat"
+    },
+    {
+      "assetId": "6c2c92c38fa30ed0de1440291b3f4ac53a428ed6ef3a3f25a1b1854841045724",
+      "ticker": "Daylight",
+      "fullName": "Daylight Ventures"
+    },
+    {
+      "assetId": "6c4212503a1e15d2d2ce105941d7a1f80a2d8526702b22d8dc96ad3f3db9d151",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name d151#"
+    },
+    {
+      "assetId": "6c5cb6d682ca7b1e7afe23422bd6274c422d4b01c1f9cd7083be57fbe7f02673",
+      "ticker": "GB",
+      "fullName": "GummyBear"
+    },
+    {
+      "assetId": "6c6081c44e83b474445136d91a803a2433dd98c94a8aa61cc45454d9702b7ada",
+      "ticker": "FGH",
+      "fullName": "fgh"
+    },
+    {
+      "assetId": "6c7b6e96c0b1fac466f8211c13264795da42bfcb856f9310df9a89bb821ca39c",
+      "ticker": "Lars",
+      "fullName": "Lars coin"
+    },
+    {
+      "assetId": "6c7d4328dcda0c8cdbd2da0ece3087681db8d65de29817a31b2b15bcb23ae1e3",
+      "ticker": "SEX",
+      "fullName": "SEX"
+    },
+    {
+      "assetId": "6c99b68415b7761a3af4c2f88c5c68a6368665492bd74c7acbe0fe14e8edbaf7",
+      "ticker": "ZANO",
+      "fullName": "zano"
+    },
+    {
+      "assetId": "6ca3fa07f1b6a75b6e195d2918c32228765968b54ea691c75958affa1c4073fb",
+      "ticker": "BNBX",
+      "fullName": "BNBX"
+    },
+    {
+      "assetId": "6ccf084ea5b341d830a322bb2d6733abdcb6f8d6b9da55eaed06b7d75e116056",
+      "ticker": "GQA",
+      "fullName": "gonbatQA"
+    },
+    {
+      "assetId": "6cd167b921a1c32f3df18154930d0604e195649614772d5cdacd086de11bad51",
+      "ticker": "JJLR",
+      "fullName": "jejolare.dev"
+    },
+    {
+      "assetId": "6cf8363e730720bbc0532bf5641ca40de0e6cee96d84818d6b956d59937e5968",
+      "ticker": "Tedfsfew",
+      "fullName": "123"
+    },
+    {
+      "assetId": "6d442cdf68a941c1608bb3dcdf1bc989c2da82eb51ce1aa280318f0a97fb5203",
+      "ticker": "DP1",
+      "fullName": "DP1"
+    },
+    {
+      "assetId": "6d8b4b0a00aa86ed68425e97eefd70268916ef91e172e1f5447d5f28fdad53b9",
+      "ticker": "MYST",
+      "fullName": "MYST"
+    },
+    {
+      "assetId": "6defa22d8874e0dd81e1e2c2a634bf67fcf676246ce4954e9c7051748fa6f618",
+      "ticker": "SPIRE",
+      "fullName": "Spireville Reserve Note"
+    },
+    {
+      "assetId": "6e3cef7806c6f77e017d93771e2ef9c536badd65c090924908c062f974537888",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "6e57be1f1e8eac4f0944ce4e55d085364041b1bb3592c3bcd923aa19164f25ea",
+      "ticker": "1M",
+      "fullName": "1 Million"
+    },
+    {
+      "assetId": "6e69e9843e95b35d21e032b13444773a9e6cd07ba6111eb99eb1c74dfa0323b9",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 23b9#"
+    },
+    {
+      "assetId": "6e8b5bc373736fbb258ad956d2897d3d1ad0878bc77d7f050a1c3001743029d5",
+      "ticker": "RDI",
+      "fullName": "Red Dragon Inn"
+    },
+    {
+      "assetId": "6ea0df669f0be5bfc573617376a8e6e55607a2ac379124ca17b55049f0e7ed13",
+      "ticker": "arsen",
+      "fullName": "arsen"
+    },
+    {
+      "assetId": "6eeac85affd424dfcd084b10928f336b95062c6d97d05ff56d886fc3ab5790c7",
+      "ticker": "ZCH",
+      "fullName": "ZANOCHALLENGE"
+    },
+    {
+      "assetId": "6f8795059d81ca2d993e7b05a74060423f38ce2d16a5e588ff86aa0cd4013a0f",
+      "ticker": "CLK",
+      "fullName": "CELIK"
+    },
+    {
+      "assetId": "6faca86f0ce981ffb3146dc98cdc9141ab546b7f95692469ea0434883433aa74",
+      "ticker": "ANON",
+      "fullName": "AnonKyc"
+    },
+    {
+      "assetId": "6fe1ba280c856da6f7d8e6eef59debc30d07af96d7c719ae544b59e03d3157c6",
+      "ticker": "SMS",
+      "fullName": "Samosa"
+    },
+    {
+      "assetId": "6fed96433ce8ea28e17bf8898c3d61ad32d94cefdd497dd60859c1aa79bdd1c8",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "706651887ff9e23b8c67ded97a55ff788189a9a78cfc1a567584e105db42e1d9",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "70a7bcd521da6bfc72a0c5c586f5b5b50154aab862e59d55890168a6633daa49",
+      "ticker": "SB",
+      "fullName": "Soibi Briggs"
+    },
+    {
+      "assetId": "70b5cb961a2cae30581d0ebeebe18e14ff601b41463d33070057ff15a9a60f8a",
+      "ticker": "UnPit",
+      "fullName": "PIT"
+    },
+    {
+      "assetId": "70e418bee0a4f0996b902c7f9465e4dedf8e213a381059040bf2ba1f8b1440b6",
+      "ticker": "AND3",
+      "fullName": "Andrew assset 3"
+    },
+    {
+      "assetId": "722a8cb632636534e0a3c39843eea881aee85c2e502d9d852bd4dc33ea854898",
+      "ticker": "OCP",
+      "fullName": "Object Counter Pro"
+    },
+    {
+      "assetId": "72adfd7e61016d8449ac6b0ccef18fe73ec1b81900cc18c55a3b6e2bc5b76099",
+      "ticker": "18",
+      "fullName": "18"
+    },
+    {
+      "assetId": "7334ed8afa31d1f282f951d13a185064c7ae52f26635fcf6ce5a2c8eabdd86c3",
+      "ticker": "RFB",
+      "fullName": "Ahmed Abdulraf "
+    },
+    {
+      "assetId": "73803df459cce222e75fa387013d117f8f9c3ee87357603c1476a885318281f8",
+      "ticker": "Memu",
+      "fullName": "Meymu"
+    },
+    {
+      "assetId": "73869e1e8f336a8c402ec22fad30e714a72d7f9369f6d6db86fa40f005c55d24",
+      "ticker": "MUM",
+      "fullName": "MOTHER"
+    },
+    {
+      "assetId": "7408003780f4d37607f4dc0ce14b538e802f8fd25131a2ae0a6e421619d9719a",
+      "ticker": "LYCOS",
+      "fullName": "Lycosia"
+    },
+    {
+      "assetId": "748ed8bc8a7883b99da6a3a92857de368cd1532a3fd7d7cb83c5b3cd3c8b79cc",
+      "ticker": "zGLD",
+      "fullName": "Zano Gold"
+    },
+    {
+      "assetId": "74e2cbf4247f121beb82d24c13e71066c6aeb2c315500ef8a164c0f72105313c",
+      "ticker": "ZQT",
+      "fullName": "Zano Quest Token"
+    },
+    {
+      "assetId": "75c4ba099ef0f98e77cce93b50beb6ab2443686e5358e39fbb65e369e7c88f58",
+      "ticker": "PK",
+      "fullName": "Peng King"
+    },
+    {
+      "assetId": "75cb52ee56efb842b3031339218544e800571f5731a2d16fa4786e9dd0d017be",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "7609e11a8beb10d0ae8ec8ca8e8c422f666686bf1ce2fe87473d60c6656521b0",
+      "ticker": "LW",
+      "fullName": "LeszekW"
+    },
+    {
+      "assetId": "77249cb337db3dc1920d1e392b9d4663d5e46aa5878e8c411c4d67f41acda471",
+      "ticker": "Euro",
+      "fullName": "Eurotes"
+    },
+    {
+      "assetId": "7780f9a3bba911b9bd382a0f620204c35045b9254d9e8d1518dabca2b11c9112",
+      "ticker": "SR",
+      "fullName": "Strategic Reserve"
+    },
+    {
+      "assetId": "77f2dee8108ab3424d4cd984de01f79b6ec4d2f8487d19a447fdb6ce629bbad3",
+      "ticker": "#BADASSET#",
+      "fullName": "Free Ross Ulbricht"
+    },
+    {
+      "assetId": "785ef30201b99c032c0ab5e45e30f49251b1f80e5304f8d33b3338f73c4d3e1b",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "78746719fba5c1238e1bf860fd77085c8a50037fac4329de37bbc38e4b362479",
+      "ticker": "WSK",
+      "fullName": "Whiskers"
+    },
+    {
+      "assetId": "78944c91b7d7c8acddd9c745bc6cd1cfd58d137ec9437241f3c62ece90b7439b",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 439b#"
+    },
+    {
+      "assetId": "78947b98bc54800d23c1ae0e3b6ca5aced9716209e9858ee3b8b6d1939fadd9c",
+      "ticker": "BTCX",
+      "fullName": "BTC Wrapped"
+    },
+    {
+      "assetId": "78ea9addd0b97c2be8e0cf84024067ccbf5671af6e6088282d3d3a55928eb6a1",
+      "ticker": "TGCToken",
+      "fullName": "The Greatness Clothing Token"
+    },
+    {
+      "assetId": "78f5c8ba7c42c0591c76af5d8d3b8b4f5fc6c10a108dd694e08e768517cc87f5",
+      "ticker": "BTCX",
+      "fullName": "BTCX"
+    },
+    {
+      "assetId": "79490b54edaabf3f5caed53373a62df97337597e33c2ec1510245c2113757c87",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "7986dd7ed8590f838111a2ebb3975edeec330b782456e34d5e803ab34bb77199",
+      "ticker": "PG",
+      "fullName": "Private Gold"
+    },
+    {
+      "assetId": "7999c36a327d476c5f6e8ab2196f9d1f91b7a76bec5fd78b2576063e61563971",
+      "ticker": "zxag",
+      "fullName": "Zano silver "
+    },
+    {
+      "assetId": "79ca5bac650f920ab6b428a7f2c55d0f663036badb0964cf576478df41eb54bc",
+      "ticker": "Nah",
+      "fullName": "Nah and Enhanced"
+    },
+    {
+      "assetId": "79d3d4ad3ef5760d7c16aa2c8f567b1e102300ffc49e09f5fabfe3affb0fc1b6",
+      "ticker": "HLC",
+      "fullName": "Happy Lucky Coin"
+    },
+    {
+      "assetId": "79fed89833bf6cc4ccd0232076ba75226966428045af3125f377cb7fc2cbbdcf",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "7a448220b53400e3e415a61a6e8782b9b122b3f9e24244981e43ad7811eaa552",
+      "ticker": "USDT",
+      "fullName": "USDT ZANO"
+    },
+    {
+      "assetId": "7a47ea6c3db8f5252c347bc23a8321672321912d3fc881c07ded0bc5cffb4c53",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "7a7e683b990de25b103cda4ff59daf17363ad4d52a6b90cc8f534ff1499c64ab",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "7aafa8983aa4bfe568d44d437f59eaef0736c0a90a32fe223b0f60ef30a8a084",
+      "ticker": "MSA",
+      "fullName": "Mass Spar Arena"
+    },
+    {
+      "assetId": "7ad9cfa1ae7efb5f439c8a52297281ef1dc943870d334aa1b77c6a4aa03736c3",
+      "ticker": "tETH",
+      "fullName": "Test ETH asset"
+    },
+    {
+      "assetId": "7aecb45b50892625ff4aff52b47159cd337cd451805e54856ab24fd07c7c39cf",
+      "ticker": "QST",
+      "fullName": "Quest Token"
+    },
+    {
+      "assetId": "7b019e8e315eb55d3d3164b159161f07304658c361ad7cd25ac03c6bdb9a360e",
+      "ticker": "#BADASSET#",
+      "fullName": "Zafi"
+    },
+    {
+      "assetId": "7b181209cd07c7d1f60c7f172de25315952e327483c65008f05135eaea3bdc72",
+      "ticker": "GXYS",
+      "fullName": "GalaxySilver"
+    },
+    {
+      "assetId": "7c3ad0c50260da34ea2288dec00ee26fe76693cbb52b764abf8ec929ced3739c",
+      "ticker": "#BADASSET#",
+      "fullName": "NH Goldback AU03136"
+    },
+    {
+      "assetId": "7cb01c34d99f24d472ab221ada8bc3e4b3b115af8a44dc972aebafde78a2896d",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 896d#"
+    },
+    {
+      "assetId": "7d6ff1af6285477e98ea9effe3cb4cc4ab618e49da3cc3fd8b76d0a665d32397",
+      "ticker": "AND7",
+      "fullName": "Andrew token 7"
+    },
+    {
+      "assetId": "7dd011d4e4b7274f50b1fe2bd0b850d4a1bdc276909ba6a4e696261d8b4c5379",
+      "ticker": "STEALTH",
+      "fullName": "STEALTH"
+    },
+    {
+      "assetId": "7e0eefb0687001386cbc94a57e32a83a6522ffc87fb62b95ee06861734a865bf",
+      "ticker": "VMS",
+      "fullName": "Vals Moneyshot"
+    },
+    {
+      "assetId": "7ec6cb41d4fe122a1d6774d031d7005e1233627394f5e90e238ce928e3dea048",
+      "ticker": "MBMC",
+      "fullName": "BITCOINCOUTEAU"
+    },
+    {
+      "assetId": "7f0669c30214784f988f43bc2e662d18077cbecbc0fac3afadcaec133234bf66",
+      "ticker": "LOSEYI",
+      "fullName": "MY TOKEN "
+    },
+    {
+      "assetId": "7f7fb7226184447f29043d447066e7f3cf80c76f48c7ebec15c77096107898a2",
+      "ticker": "DIR",
+      "fullName": "Dinar"
+    },
+    {
+      "assetId": "7fd6ea0f9dc5c56acab016a8162a3d4658c71cdd1f9574830f1f88a78e4023d5",
+      "ticker": "ZC",
+      "fullName": "Zanereum Classic"
+    },
+    {
+      "assetId": "80269febe603a34ac6ead3cd903f48f977843baf6f3545949dffeafca53659e4",
+      "ticker": "GAS",
+      "fullName": "RISCraft GAS Asset"
+    },
+    {
+      "assetId": "803f0d245a4b567b113773f6d8e2b28e7474290d27be7bac5fcf716af9c90906",
+      "ticker": "zchan",
+      "fullName": "zano chan"
+    },
+    {
+      "assetId": "8093f20328b3df2cd69bab183c32f2dcb12cb33b61b4bc5df456d15dc274972f",
+      "ticker": "CTC",
+      "fullName": "ConnecTest"
+    },
+    {
+      "assetId": "80ee606cddda04ee918bb97be472aa850127332793d99b298aba7ca1f1924afa",
+      "ticker": "TGCToken",
+      "fullName": "The Greatness Clothing Token"
+    },
+    {
+      "assetId": "817bb48e7d2e563d062e280dc5df198434456a980f8f013476ce2486663135e1",
+      "ticker": "Test12",
+      "fullName": "TEST"
+    },
+    {
+      "assetId": "81831e498bb188ac39166ee274aad702642657d87848ac9edf7eba04710020de",
+      "ticker": "assdasda",
+      "fullName": "21213"
+    },
+    {
+      "assetId": "81c2a804075a1ad88a21344066ec6a22b59d10467cb76b3d95c3f85221c6a562",
+      "ticker": "FOLIO",
+      "fullName": "Francolio"
+    },
+    {
+      "assetId": "81dc781f0b8cc721efeb8034339217bc893d393aa575cc9f42f08d5273d14639",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "8207b10087cb35a3201b47a268775f971c98ebbe22502367590a822a1d6f0b68",
+      "ticker": "NUR",
+      "fullName": "Nur"
+    },
+    {
+      "assetId": "825e09907eb8bd1b40f9aceaf130f03bb91963ca9afdf574e853bb178bd20969",
+      "ticker": "FatGBP",
+      "fullName": "Fat Cat GBP"
+    },
+    {
+      "assetId": "82b55b6edc2ea2d3b95f512c8845ae77a83bf47575a379d350dcf47dcba58492",
+      "ticker": "AKIN",
+      "fullName": "Akintunde "
+    },
+    {
+      "assetId": "82ea8616d9b3e837d1303d05d1704be7434a1df29f8913e58d48399bb9c4057c",
+      "ticker": "SOL",
+      "fullName": "Solano"
+    },
+    {
+      "assetId": "83147edfe3db269bfddb8111de942846de6267598895f1d05b450922d5b0b398",
+      "ticker": "ZAFI",
+      "fullName": "ZAfrica"
+    },
+    {
+      "assetId": "832e62bc22f699531fa1c2ac1eecab2ef393d88764d1722ae0bbaf27487b84df",
+      "ticker": "Wonderland",
+      "fullName": "Wdl"
+    },
+    {
+      "assetId": "833314890e4a219b163147c1cfae818c1261f048da612f47228947b4e76959f4",
+      "ticker": "#BADASSET#",
+      "fullName": "CannaCoin"
+    },
+    {
+      "assetId": "833f49e1ad9b1f90c2ddb0b775034b97f07f8993045b91987678b0b8a017829e",
+      "ticker": "AE",
+      "fullName": "After Encryption"
+    },
+    {
+      "assetId": "837f11cf28a0319a30c79142ed20e5c35cb667d2d4c80d22ce947651dcc2dde7",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "83b50792f8c49c44671c64469c11d20dde17c09cc7ba3c17791173c2b8d6f77c",
+      "ticker": "dsds",
+      "fullName": "dssd"
+    },
+    {
+      "assetId": "843a32154449de33eef127a98d92da2be75723843c3390cb263d5fda7e0057eb",
+      "ticker": "DC",
+      "fullName": "DeLuca Clan"
+    },
+    {
+      "assetId": "8462bc0241bd3b53b16436905d08ab52ea9994f06bf73def6f67d8b7a7ab9cf1",
+      "ticker": "ZUSD",
+      "fullName": "USD Zano"
+    },
+    {
+      "assetId": "8463effab3363b3c9af6f6058b2b684728f5d2f8bb1a4c25eba8f99a3c4fea4d",
+      "ticker": "GBT",
+      "fullName": "Gonbat"
+    },
+    {
+      "assetId": "84c27bf15ad5dfe70d916a4d07f17ab6f437c310d4c5fd68e6f5843e822ae40c",
+      "ticker": "LEX",
+      "fullName": "LEX"
+    },
+    {
+      "assetId": "8539672c13524fc55145eaa422c53ecfe1e63cdcd162f2ace0e40dd8e900a992",
+      "ticker": "TB",
+      "fullName": "Tinubu"
+    },
+    {
+      "assetId": "856c6d1ee7e3028c3a3c8ea9f49fddf79bbe954226414a510f19ae9d7e01b86c",
+      "ticker": "DP12NEW",
+      "fullName": "DP 12 New"
+    },
+    {
+      "assetId": "859e3dc6b387b7d5384ec9ce4d751df4e2077da784efedc2d1b691a2bec02eb0",
+      "ticker": "AYENEE",
+      "fullName": "Ayenee"
+    },
+    {
+      "assetId": "85b2f5385bc69eef6ec867c688d6731668c0b4f95ef7ac823640e40d2b9cff31",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name ff31#"
+    },
+    {
+      "assetId": "85bd735297992ea865072078e363aaa57fb49cfb1b3f5fd55dc9c29a47c32f6a",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 2f6a#"
+    },
+    {
+      "assetId": "85c4545259ba665b7b8644ca577db53688d47cb22c4c72507364362feb832af2",
+      "ticker": "123",
+      "fullName": "123"
+    },
+    {
+      "assetId": "8606c79cfaf8ae390089631159984dad3247fccb4964f5d9c207b1c4bdf434c0",
+      "ticker": "zCTL",
+      "fullName": "zCITADEL"
+    },
+    {
+      "assetId": "86143388bd056a8f0bab669f78f14873fac8e2dd8d57898cdb725a2d5e2e4f8f",
+      "ticker": "fUSD",
+      "fullName": "Freedom Dollar"
+    },
+    {
+      "assetId": "864dae76e0b831fa54cff75a927e7ea6e13e11b2e0812efb10a1ce2fa739f350",
+      "ticker": "BTCX",
+      "fullName": "Wrapped Bitcoin"
+    },
+    {
+      "assetId": "867931753198fa08dbeeba22c3ffc958ee642e03659f487725b374264f667b18",
+      "ticker": "AU",
+      "fullName": "Arss"
+    },
+    {
+      "assetId": "86eedf0c186d7ad2ca14fbe419ef0d0515462b1bb3cd713e86508bcdffb81af1",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 1af1#"
+    },
+    {
+      "assetId": "873e63aecaa4f9289edd86f3acb0c59810cba11065a1c87226f909d7e86270f7",
+      "ticker": "GLD",
+      "fullName": "Gold"
+    },
+    {
+      "assetId": "874d4eca9329f8bb31570df7a1c2f2db1b51b6e947448002bee715bdc00edf34",
+      "ticker": "HMUS",
+      "fullName": "HACERMUSICA"
+    },
+    {
+      "assetId": "8822fcb4b70da26ef48c2a79b6525d78e15f02d88dd3b4ff3c5d74fb6d31d024",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "887520b2f95f7ffc4a84949c2fcf291610130b8bc80cab77e03e0e5bcd4e0779",
+      "ticker": "SE",
+      "fullName": "Stars End"
+    },
+    {
+      "assetId": "88c7789164ef73a76ee68e62059c5f8d8af007f2306c376c5f88f43cfd50a26a",
+      "ticker": "#BADASSET#",
+      "fullName": "Test nazar "
+    },
+    {
+      "assetId": "894b4a0dfc394c3b86f8caa256e53217e3a1e8aeb4a927b632cc2c4d966dddf4",
+      "ticker": "USDZ",
+      "fullName": "U.S Dollaz"
+    },
+    {
+      "assetId": "8aa1440ee6f9655063cf95aba564c572a00cec9d2bbd6f8efa458ffc8064ca4d",
+      "ticker": "test",
+      "fullName": "test z token"
+    },
+    {
+      "assetId": "8b0d34720cf1cb5c0d4c9b5e4f6d9b0c5ddcb1087b239b5efe966d5dec8ed0ec",
+      "ticker": "TEST6",
+      "fullName": "Asset"
+    },
+    {
+      "assetId": "8b141b164fcb92a4f3c6523c3d8e9faa9bf31c7606e53357b2e143920a84da07",
+      "ticker": "LOLDONGS",
+      "fullName": "LOLDONGS Confidential"
+    },
+    {
+      "assetId": "8b78649e89849a4c075aeb530bb8cc90bd91eddcff61ed12d20c4900fdf5cb24",
+      "ticker": "Test31223",
+      "fullName": "Fdsdsfewq"
+    },
+    {
+      "assetId": "8bfbc7d4563937dcde49b4c75f09e53962e4575bbdab5b24f7d417f18bbc69a5",
+      "ticker": "GreatTaking",
+      "fullName": "The Great Taking by David Webb"
+    },
+    {
+      "assetId": "8c3fae5632ebb83d53a530fb6bc6e1dc41ad249f9221d58529dcb9d1bd237984",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "8c59eb7ef4f51e5cadd1aae3891a36a5513a558c7905bf5636a17b1460e5f1a8",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "8cde48ae47e7a4701bd0e8ce1b7383fb87639e273ef949cefc81bb1f3cd39e13",
+      "ticker": "TGCToken",
+      "fullName": "The Greatness Clothing Token"
+    },
+    {
+      "assetId": "8cfaf3d6099bbc3e6cd7f2b327af4345385e7b51c3d1fd4d4f6ec4a32ae15e7b",
+      "ticker": "BTC",
+      "fullName": "Bobo Troll Coin"
+    },
+    {
+      "assetId": "8cfd0ddc6fd5cbedd0e9381c4c637f7e9b7824b04c8a624db65f2e256894e9fc",
+      "ticker": "MRUB",
+      "fullName": "Market Ruble"
+    },
+    {
+      "assetId": "8d456393e63166eafc517ffabaf4b19c3badebc54fe3ce99fedf3d1ed710fc25",
+      "ticker": "Bunney",
+      "fullName": "Bitcoin Bunney"
+    },
+    {
+      "assetId": "8d695b85344843b45a40ab9b3441f295b36ae9a8b66557dd6f089e90067ea681",
+      "ticker": "testewq",
+      "fullName": "test wfds"
+    },
+    {
+      "assetId": "8e16639e149bcd1696d389ab7d8fcdad9cf424d8a74e96b050775684dea0097c",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 097c#"
+    },
+    {
+      "assetId": "8ea3c9d77886cb4a14547a475409bcbe16671980a32315d1ffd8a1b283a22403",
+      "ticker": "#BADASSET#",
+      "fullName": "Test1"
+    },
+    {
+      "assetId": "8ea6ef08e5242e116c6280f4f0a8f5a39367ae60cd17909cad6b1ee8ec9ea304",
+      "ticker": "AOYN",
+      "fullName": "AOYN"
+    },
+    {
+      "assetId": "8ebcd722c2c27b2d98ec1e424570b779d5e69d8bfc869571d5768408391d4faf",
+      "ticker": "GG",
+      "fullName": "GoGo"
+    },
+    {
+      "assetId": "8ecbfa33f1c0800e05ab74b7e206c64e5fd4e81a4556151d53fde33ffc1b3b4d",
+      "ticker": "ZH",
+      "fullName": "Zano House"
+    },
+    {
+      "assetId": "8f944466ffe0d0a6859db568acfbaae69f727e7770e5a3eff428db9aca53346c",
+      "ticker": "fUSDT",
+      "fullName": "Fake USD Token"
+    },
+    {
+      "assetId": "8fab4566cf07fcc6e4bc9d9a82890403b5c1472f36f07656e5ca6eb8463ffa0b",
+      "ticker": "XAGS",
+      "fullName": "Silver XAGS"
+    },
+    {
+      "assetId": "8fe10c14b747be15d5126186ed2a1d5ecc1fcba29fe1ad2809d5115434af5c05",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 5c05#"
+    },
+    {
+      "assetId": "8fe5d5a26cf9793805ced7473c1afd30d70a640dfa21ac8079e1059865dd6f05",
+      "ticker": "ZZZ",
+      "fullName": "ZZZ"
+    },
+    {
+      "assetId": "9004ebcebdc9c14e567d056bc9d5232ab7d06e55acd8aee1233e5bd7fa8d74c2",
+      "ticker": "NOID",
+      "fullName": "Parano1d"
+    },
+    {
+      "assetId": "902681f8843833eb68609323ba8466c1166095329ae61c1cb5e2ec3ef13c4753",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 4753#"
+    },
+    {
+      "assetId": "902ed2858a62ece82307160bc9ed96558c30874a89e54c703831a419e2cc7f14",
+      "ticker": "DP6",
+      "fullName": "#bad asset name 7f14#"
+    },
+    {
+      "assetId": "9083a07c63df4fb9f50a1ca8d0534557b0a254fc1437549f2be2127014e90a60",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "909ba4caea7827fdcdf249e6f39ea8695dcc78b24f209eccc1f06bac33b790cc",
+      "ticker": "XUSD",
+      "fullName": "USD Dark"
+    },
+    {
+      "assetId": "911b9d025f92cd0b3b99c79148b2e3c5383b09fb494eee57d0ec654fb7ef4b1b",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "911bf7e250b574e3798eb992e391d727fa524058cca32f8d58a6a1a17c02290f",
+      "ticker": "TESTTTTTTT",
+      "fullName": "test tokennnnnnn"
+    },
+    {
+      "assetId": "9153a6bb74a8bc7ce68261f5a92c0e812ca72259556a6ef322d9a6a8417a2f16",
+      "ticker": "#BADASSET#",
+      "fullName": "Free Ross Ulbricht"
+    },
+    {
+      "assetId": "916a8edaf09ea71c9a5d62adb25f93cae66be6fe16fc9f2e341f10b50d23a7be",
+      "ticker": "TEST",
+      "fullName": "Testies"
+    },
+    {
+      "assetId": "916e2c8808e14f10d755d9ea3e0541b0777daba23c91629c72a3b508ff9b2428",
+      "ticker": "cat",
+      "fullName": "CATS"
+    },
+    {
+      "assetId": "918c0927a3764ccdb50b558036af1b332e379ad022702e24a74532e4d01ed96b",
+      "ticker": "CS",
+      "fullName": "Cryptospace"
+    },
+    {
+      "assetId": "91aa05b38014344913b7a95a605bfc6f4ae82e732fc6d59f43d14d87721bc2d5",
+      "ticker": "OZ",
+      "fullName": "ONAZ"
+    },
+    {
+      "assetId": "91b246480a1e57493264315c329c52f82a3dc7314117f40078bb00e8d39791cc",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 91cc#"
+    },
+    {
+      "assetId": "9231799407653f534fc5b724d5095bae1f875e6d94c09859814c44809f1442cb",
+      "ticker": "WLW",
+      "fullName": "WONDERLANDWABBIT"
+    },
+    {
+      "assetId": "9275ee41e40080a59a3715dd303dc770f7d0cc8efbbfb36fb4aa80f5cff16330",
+      "ticker": "PACKS",
+      "fullName": "Packs"
+    },
+    {
+      "assetId": "9283516008d9079c51e9b58bd93aa24f1ff48858ab349db8ffb669ea4d80a8e0",
+      "ticker": "Btc",
+      "fullName": "Bitcoin"
+    },
+    {
+      "assetId": "93287091b517f6ca9731ce79969b2665b8bb8050ecbd22caa51cdd4ddbdd91a3",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "933f150787d77159bc924aca87ded68d9e14238e7d32deba8e42794e0c70dc37",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "935255516d4754f59860521de95e41e0e3f7aa1e70571b76e754558aa87aff18",
+      "ticker": "PSIL",
+      "fullName": "Private Silver"
+    },
+    {
+      "assetId": "93984df1d94ec0386999f96f37d8f423a5297309dda4437f2b4a75c91c6a22ef",
+      "ticker": "#BADASSET#",
+      "fullName": "Test nazar 3"
+    },
+    {
+      "assetId": "93da681503353509367e241cda3234299dedbbad9ec851de31e900490807bf0c",
+      "ticker": "ETHX",
+      "fullName": "ETHX"
+    },
+    {
+      "assetId": "93fcb3f5ac5c12543fdb8ffba4abe71ee7dcdf766f4a741cc1c519ffae346dd4",
+      "ticker": "JG",
+      "fullName": "JonaG Coin "
+    },
+    {
+      "assetId": "94236c419a564cb8c16589684578682f80d1c71866bb5f0516025c38ef01a959",
+      "ticker": "usdt",
+      "fullName": "usdt"
+    },
+    {
+      "assetId": "9486518b50f9353657fb87ad2f5389a3c04f8fd16a6b23a28105c6ef08450606",
+      "ticker": "Asm",
+      "fullName": "Assemb1e"
+    },
+    {
+      "assetId": "9489195b85d188ef29edb96f0d14a9eb01bb3bdeccff5667108f9a7f2d50f866",
+      "ticker": "TC",
+      "fullName": "The Chairman"
+    },
+    {
+      "assetId": "948dad6c2e68695b00e9b38c53da5dca91133ed965f59d0f84fc4c934394549c",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "949d1dac7b64e1c2c40ac1f14e080a4a13e9e5c836ba2c68479858be9fc9586d",
+      "ticker": "SSX",
+      "fullName": "Spoon Savings Reserve"
+    },
+    {
+      "assetId": "950fad30af01565ff2fe4caebd027fa8ebaff08bd9caa34779085c049b5e4799",
+      "ticker": "Val",
+      "fullName": "#bad asset name 4799#"
+    },
+    {
+      "assetId": "9520ce98ea70e6462dec38f2a44e1042dfb563953846208ac6530d2a136b9d19",
+      "ticker": "Happy",
+      "fullName": "Happy Coin"
+    },
+    {
+      "assetId": "953968bbb9f6aaec3a238e20a9ed54f3c2fb604d78641fb1e95bce690d079352",
+      "ticker": "xUSDT",
+      "fullName": "USDT xAsset"
+    },
+    {
+      "assetId": "9546a45b3f6e629cdac9b29f1471b16b2951838d2a6da6921ae0326cd2263999",
+      "ticker": "NINJOID",
+      "fullName": "Ninjoid Token"
+    },
+    {
+      "assetId": "956915be8e61d7352e01dbba499a5c63bf68f69cbe68fb6829e83369c44247ab",
+      "ticker": "Tra",
+      "fullName": "TriCon "
+    },
+    {
+      "assetId": "95ee037c2a150415eff7c4a2fb5a70b1cacad3aa4331ee04f25f8cd4bcf6790a",
+      "ticker": "My",
+      "fullName": "Mutmainat yahaya"
+    },
+    {
+      "assetId": "962b7e3d69a265a566cddcbcbe39bb5f4daf4c93a54a7787abd1ec9c323f5cdd",
+      "ticker": "BURN",
+      "fullName": "BURN"
+    },
+    {
+      "assetId": "962e36ed5fdd404d4032b3ba2edcf46640f68d029a4fbe00a8a655af249d4442",
+      "ticker": "SFT",
+      "fullName": "SoonerFest"
+    },
+    {
+      "assetId": "96b657d45f5f5133240127a822d89c77be101944af84afc777550d3a367a5c6e",
+      "ticker": "PGLD",
+      "fullName": " Private Gold"
+    },
+    {
+      "assetId": "96b8a332c8e4060660adf484c7a120ce11171d257604e84495fed03cc0e2da36",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "96c84162eee2fc9564188906fe7aca093bb84f0dba83c3ae5659b0184e62bce3",
+      "ticker": "PJA",
+      "fullName": "Pardon Julian Assange"
+    },
+    {
+      "assetId": "9706425659f45bf2ce9206aeb9b42f3e05935e63a80585a2621d0a0a21873071",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "9711f7ecdb376f2274aa0f30271f9abeda213a5569de55ce4ab33d452ea12d9a",
+      "ticker": "ZBTC",
+      "fullName": "Zano Bitcoin"
+    },
+    {
+      "assetId": "972341b8d09975fc019a869524b45535b848f87074fd01adecbd8f5bf829032e",
+      "ticker": "HFONSYBGN",
+      "fullName": "HFONSYBGN"
+    },
+    {
+      "assetId": "975e5e6a05c68d47d59a91a32dab2dd0a51d3ae8e777db0e8b5526cc946d1171",
+      "ticker": "RMZ",
+      "fullName": "RMueezdeen "
+    },
+    {
+      "assetId": "97607ec5fb61d5a4b6435165378ae5be45acdeacbbf657a6fe0018c9c1dbda77",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "97b90229d5bbc126072450253a6c1bd624f149890159c5d306499de50ad7c314",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "97bc2b09c5ea5546a7763a98c1efb910a37cd0347cc50e011a4718cc814f01ac",
+      "ticker": "USDZ",
+      "fullName": "USD Zano"
+    },
+    {
+      "assetId": "97dda00bdf5b16b3fcc351611d4cd222df1de80e2c196a67b7aa5d1e2373e83f",
+      "ticker": "KP",
+      "fullName": "Grey anatomy "
+    },
+    {
+      "assetId": "97f7ab235e4be1c9f43aa2979012ba44b5db13b82bb4dbbba72daaa599242d05",
+      "ticker": "XHV",
+      "fullName": "Haven Protocol"
+    },
+    {
+      "assetId": "983f9b7a76cb4371fc5c540f4e3f292b4d3db94a2871688e29107afe53eccaa2",
+      "ticker": "MAZ",
+      "fullName": "Maz"
+    },
+    {
+      "assetId": "98624a753e7870124b4e8a9cabea8eb26e4396355d7ba7fadc39a55bcd3b0d4c",
+      "ticker": "Nuhu",
+      "fullName": "Abdulkareem nuhu"
+    },
+    {
+      "assetId": "986ddddd5057e5d0441f1283884b1bc3bcaa364277e2e669a74580a944df66ac",
+      "ticker": "OCS",
+      "fullName": "OCS"
+    },
+    {
+      "assetId": "989fece6586be6d31b0edbc2d066978e618e8ad48b52aba232c8cb3faa120120",
+      "ticker": "ANZIKUA",
+      "fullName": "Anzikua"
+    },
+    {
+      "assetId": "98a250b5cb7de6512b8f50d072b27898c8ab9ff2eea38d5fb1e574e257d800ef",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "99519137899a41dc36fd6cabfa670da5988dfbdb28bfff332940f704f525c3da",
+      "ticker": "favtoken",
+      "fullName": "favtoken"
+    },
+    {
+      "assetId": "9961584fd49535b513c4ad6d7963fca0579143ff8f6433378ef0649036197c7a",
+      "ticker": "Sil",
+      "fullName": "Silver coin"
+    },
+    {
+      "assetId": "99ad51f4d72f9cf6d19c16e084ef3db5db096736943c3074ee67e4b304148f57",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 8f57#"
+    },
+    {
+      "assetId": "99c723c99259b39f3bc1af3d4f55a7d6d49613d6b6438e8bf771b8a5e0c34509",
+      "ticker": "#BADASSET#",
+      "fullName": "Bit "
+    },
+    {
+      "assetId": "9a5fe9f86a74011d38a245d43709218298dd085cf3df359e25b6a50f7ff1f4c8",
+      "ticker": "VT",
+      "fullName": "Vampire Tavern"
+    },
+    {
+      "assetId": "9aef281f09f025043817edf746129b8fcdd3f3b66e9212ded59fae3534be9178",
+      "ticker": "TGCToken",
+      "fullName": "The Greatness Clothing Token"
+    },
+    {
+      "assetId": "9b4e8f4d5704ff2dbcad5bd158b94eb13f13bdb2b51616c3f5433525d3f02db1",
+      "ticker": "NZ",
+      "fullName": "Test token Nazar"
+    },
+    {
+      "assetId": "9b96533af9383ec7d34be536dbe9ae485673470847094da86387cd3dfb17919c",
+      "ticker": "fIBD",
+      "fullName": "Fake Ibiza Dollar"
+    },
+    {
+      "assetId": "9bf34f39b67c0e67bae86f77c045baa680d0b84ccc8bc15039a482b0a5d93634",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 3634#"
+    },
+    {
+      "assetId": "9c46c9d1dc8cdc0b4b17c5283078de57e4f61fb1f1f37068e8c7fa5fc0d32a17",
+      "ticker": "#BADASSET#",
+      "fullName": "DP-3-2"
+    },
+    {
+      "assetId": "9ef1f209ea31fc3acebf134e6116ab7c4d5f275c6694876d4c67d9d61339eb93",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name eb93#"
+    },
+    {
+      "assetId": "9f0084d99ef5edb219ae1e73a402f4edcb53db7b489e194500f637c20df45ea8",
+      "ticker": "JJLR",
+      "fullName": "jejolare.dev"
+    },
+    {
+      "assetId": "9f6ef2764c4d58802b8cc993a599d81d8b5425e012504a386f3485f7440c5c04",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "9fa7684af2ca869de44b4249aeee52d8d75723ce64abc2865fb3b5a4ea267af4",
+      "ticker": "KAS",
+      "fullName": "Kaspa"
+    },
+    {
+      "assetId": "9fb5b62ff8422e49789be3ca9ba38ebac4138c02af7f706752c42d72e7cb7680",
+      "ticker": "UnPit",
+      "fullName": "Piotta "
+    },
+    {
+      "assetId": "9fd970493fd24d02a2ec89eaefe3a038738d12580c8af5d0aec25784bc3efc51",
+      "ticker": "bilge",
+      "fullName": "saki"
+    },
+    {
+      "assetId": "a03cdefbb9d1c6cdf9eb64404ae1a82153760d1f8db32d5784a82eea1964f1d3",
+      "ticker": "Zxau",
+      "fullName": "Zano gold"
+    },
+    {
+      "assetId": "a10c937bb84b63d8abcbd384c557ba316d32d746b3afe11ccbe97deab1ff4deb",
+      "ticker": "Q",
+      "fullName": "Quantum"
+    },
+    {
+      "assetId": "a12f7c4a4f06b6985590dff8295fe65036c6c29a6b0d0d5214e17315d4ab09da",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "a1697261dc0238d03f040c0b7ada9fc9c4e7c3625079c31f7c40ced6c5c0cdde",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "a16c12aacce125e121800a58684848bb1ac370cb18aa4f47881b749590274a2a",
+      "ticker": "ZEC",
+      "fullName": "Zcash"
+    },
+    {
+      "assetId": "a17444dcfafd54577615675cfa9b6cc07d1b486ba882540becdfb70a3e099d12",
+      "ticker": "CTR",
+      "fullName": "Catrovert"
+    },
+    {
+      "assetId": "a1b95d510f99ae6444eabaef48c27b5b61dc794f31b9913b406f1a886d029c34",
+      "ticker": "Obs",
+      "fullName": "Orbies "
+    },
+    {
+      "assetId": "a1ebe03f22c2ae678f74a3282c622a56bef064953d3ff8cc5df3a5f208c04a4e",
+      "ticker": "#BADASSET#",
+      "fullName": ""
+    },
+    {
+      "assetId": "a1edd85e4412ce0a6b711f51a2ad71282a0a20ffc106ce2b82c5e95e7555519f",
+      "ticker": "TEST4",
+      "fullName": "test new token"
+    },
+    {
+      "assetId": "a2902e403139b5fc35c1f0b8649e1155fbdac9d76a5516b3c931844d2c9ace87",
+      "ticker": "DP3",
+      "fullName": "#bad asset name ce87#"
+    },
+    {
+      "assetId": "a2b476c0f6f6dcbd41fc033b79dd769d45796b39411e295194c06f0707382f04",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "a2c3ad2cdf0485ee559c6cbfc1f10e9160d1c4c842325cf0b6ef8cb653d52376",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 2376#"
+    },
+    {
+      "assetId": "a2f9a5551800ff050c270018fb11cda7108a6a1f9864ac66be0027133041e4fe",
+      "ticker": "AND12",
+      "fullName": "Andrew token 12"
+    },
+    {
+      "assetId": "a36f810c4ad6d1180d0838cb67807e14f6be656c08d213f69584924c779c7c1e",
+      "ticker": "xBTC",
+      "fullName": "Bitcoin xAsset"
+    },
+    {
+      "assetId": "a4540390dd3830e6cd9a1bc3b6b4f3e3658139969c36598ef9a09b94f88f760c",
+      "ticker": "fEURT",
+      "fullName": "Fake EUR Token"
+    },
+    {
+      "assetId": "a4583d95c98e4016a0eefa647251a6be9f25a938dde3a612a37a9efcd9903450",
+      "ticker": "fUSD",
+      "fullName": "Freedomdollar"
+    },
+    {
+      "assetId": "a47940cb666d9b370de03a6068aa009fa6c6e6597f69d0a0e016d4aa98acb29a",
+      "ticker": "ZRO",
+      "fullName": "ZERO"
+    },
+    {
+      "assetId": "a5194836e78acca31d6d1c43310b71c7597181f1f5e8613d506b26c4cea218ea",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 18ea#"
+    },
+    {
+      "assetId": "a52ff1f0c39ece16c1e8563ac6065dcecb9257c784794f10610c6e3bec6cab67",
+      "ticker": "EBT",
+      "fullName": "Electronic Benefit Tranfer"
+    },
+    {
+      "assetId": "a5c460ccc1ac464dde148c7f85bbc44b4194d0179b4cef757e03f16ec608d261",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "a5c8cbf48eb3ab05fd3ad3dbd826b3399d558015e2595d5c137798f72107ae3a",
+      "ticker": "EL",
+      "fullName": "Enigmatic Labrynth"
+    },
+    {
+      "assetId": "a5d2f40cee714d89ae4952fcab0be33d0cc47417deaa292f7ef47daa9a47dc16",
+      "ticker": "SAB",
+      "fullName": "Sabong token"
+    },
+    {
+      "assetId": "a60bd7f8d17599413b019aca429f6c163bebf3c67716efc7b2157d1ca2c6e91c",
+      "ticker": "USDZ",
+      "fullName": "Zano USD"
+    },
+    {
+      "assetId": "a65bf42170b3f86d638bb654b8d23c896eb21b90a453f5dab2a3c5216b050437",
+      "ticker": "MNOTE",
+      "fullName": "Maximiliam Notes"
+    },
+    {
+      "assetId": "a68342ddd9e360d32bdaef8479aadfee80bc39ef175924154fd541af02b3203c",
+      "ticker": "XOXOXO",
+      "fullName": "xoxoxo"
+    },
+    {
+      "assetId": "a7c2c0024fcc91ba642763f9070003435f7658f9ddc61e56028fecf468950d78",
+      "ticker": "SHK",
+      "fullName": "Shronk"
+    },
+    {
+      "assetId": "a801db97db8223ea95d23884c837ed561f2efb1045acd0ab83b862e17d880b6e",
+      "ticker": "DDP2",
+      "fullName": "DDP2"
+    },
+    {
+      "assetId": "a824f79a77e4245fda4c460857528709b271d626fe7494e62476ecc6eb675353",
+      "ticker": "#BADASSET#",
+      "fullName": "Free Ross Ulbricht NFT"
+    },
+    {
+      "assetId": "a8577735fce6c394b33b531de197e1a741a647fc280eb55a386fa318aabbfb57",
+      "ticker": "GCHD",
+      "fullName": "Gigachad"
+    },
+    {
+      "assetId": "a8595dc5dde94b599facf6e21ca4f462c0b3f421c4ec18404d4c2509451aa31e",
+      "ticker": "GBT",
+      "fullName": "Goldback Token"
+    },
+    {
+      "assetId": "a867203d9861652a46fbf7f2821ee3c8e3a5237a78bd1e76e9d87183bd6bf0ba",
+      "ticker": "#BADASSET#",
+      "fullName": "Test"
+    },
+    {
+      "assetId": "a8941b64248b129813f4db8278f12e8a360883401087f9e7ba44d1446b2993df",
+      "ticker": "Teste",
+      "fullName": "TESTE"
+    },
+    {
+      "assetId": "a89c349234822908337dd9083bfd4e45396f882be13b3c1a4e5ffadf9ed33de0",
+      "ticker": "BANDIT",
+      "fullName": "5a8e0a730b133fb83915ba0e4335a680ae9d07a99642b17774460560f3b003d"
+    },
+    {
+      "assetId": "a8eba736ad0a10082d1b200c86e9cba2f1ba6fb1257191e60f148e55c639280e",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "a8ed39cf5cb8fa5c4a673fdd9754559d060689524408e7fd0cef87e207d51887",
+      "ticker": "Ddddt",
+      "fullName": "Ddddddttt"
+    },
+    {
+      "assetId": "a90adc2d025e8ae898baf3d9245ac6e82601289563b0d7bc00a76bccd86054fd",
+      "ticker": "AOL",
+      "fullName": "Advanced Operations Logistics"
+    },
+    {
+      "assetId": "a92b2ae17a46cb69dfac7720a5621880aba7b358a997e6eb1ad52ed4fa390dcc",
+      "ticker": "Jess",
+      "fullName": "Jess"
+    },
+    {
+      "assetId": "a9328d65fe666e25100bb51fbffb415500339c55794e03930343729fec3cfefd",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "a9365596058ff6e1ca7574bc8028f99148fc781fe58fd83e9c2050b754badbf7",
+      "ticker": "Test",
+      "fullName": "Goldback Test"
+    },
+    {
+      "assetId": "a9572a49269a0772d94e1a24f93c49f71cd69e9c3b72bbc1c5dd63c49b0fc132",
+      "ticker": "shib",
+      "fullName": "shiba"
+    },
+    {
+      "assetId": "a96751c213386e932e3bee28e09426e010013c5eb58e2e0b4d82a0c795fda9c7",
+      "ticker": "TZX",
+      "fullName": "Tezanos"
+    },
+    {
+      "assetId": "a9af33f37eb22f04e3193e63f98936e4d0d4f0581a92268219e422239fb05bfb",
+      "ticker": "Aga",
+      "fullName": "Agnieszka"
+    },
+    {
+      "assetId": "a9f3d6f3f8f464b104071bbcebdf925d0f5bb818e9e109ac993a01c14349a599",
+      "ticker": "NEWZBT6",
+      "fullName": "newZBT6"
+    },
+    {
+      "assetId": "aa0303d4a0aafa5a73da8385d78812eeeee6284e70a98ef317f5c50a27ff9ac7",
+      "ticker": "TRUMP",
+      "fullName": "TRUMP"
+    },
+    {
+      "assetId": "aa098effe66d3b64b09b49d33a3af02321fcc1309a6eef78a8ee392b7b33310e",
+      "ticker": "zaza",
+      "fullName": "zaza"
+    },
+    {
+      "assetId": "aad8d3864f43151582376cfb0f86eb00e016ac096af3b1cccd7aa5c5df03f131",
+      "ticker": "LOZY",
+      "fullName": "LOZY Coin"
+    },
+    {
+      "assetId": "ab6ec8a47d03714703895d30fbffd6365a6d687add7f4aa1f0c01a178ffb14bf",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "aba9cf83b5732ec6eded2811145f7b3c380fd4f603a629a6e58ecd63c702471f",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "abb752329d1575216aae897b85532841504e46d75a57f70531efef75ce4b96b6",
+      "ticker": "zETH",
+      "fullName": "zano ethereum"
+    },
+    {
+      "assetId": "abe79153ea9b83d348d9e69566d806035badb88f996146005b157fe0af8966a6",
+      "ticker": "AG",
+      "fullName": "AnGreg"
+    },
+    {
+      "assetId": "ac5766be711a5e9f575fafb707d68e016fcca36342fb2abc1b33eede5f84b5f6",
+      "ticker": "#BADASSET#",
+      "fullName": "Orbies "
+    },
+    {
+      "assetId": "ac7d57527babfb5b1cc35795f4cf7b6e1442090a274bda0e23876a52dea35500",
+      "ticker": "DBZ",
+      "fullName": "Dragon Ball Z"
+    },
+    {
+      "assetId": "ad19f14c7b48f9982f7175a312a4634c8f7898dee5f20e6ceeb786d9d37fd052",
+      "ticker": "TXD1",
+      "fullName": "TXD1"
+    },
+    {
+      "assetId": "ad35232dc5762322b828730ab955f1f81fff6411be3d9df804b898ef1b42e747",
+      "ticker": "SW",
+      "fullName": "Shinseina World"
+    },
+    {
+      "assetId": "ad383033e745bb1481cbe4bb93c89a8933d64518a4b795787d9f304155fc7b01",
+      "ticker": "AND8",
+      "fullName": "Andrew token 8"
+    },
+    {
+      "assetId": "ada00aab1499f93c0f7718d7da912d26ac1825a01d5034c04290d8f3945a166e",
+      "ticker": "ENB",
+      "fullName": "Enbrypted"
+    },
+    {
+      "assetId": "ae23df1cd1bfa58e198e677397d258da3d0e7065c9089d1f4f2ab88a29b040b1",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "ae390cc3984b7f63507a31cb09345818ea542396e9835c605eec69710fa567a7",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "ae9522e65153d1e9f4b96212110e3a98c275f911c6ea1142e70bf2d45ce5ed59",
+      "ticker": "WMT",
+      "fullName": "Welch Meadows Token"
+    },
+    {
+      "assetId": "ae978a6f2f0c9c08267b326288c1173299c03a8e9488d9a336fa93f8c776927f",
+      "ticker": "ZZZ",
+      "fullName": "Zs"
+    },
+    {
+      "assetId": "aec8160fe1e4d80861ef2715be2b9123e03ce4c03843e5c820bbf7a12d354553",
+      "ticker": "Zanero",
+      "fullName": "Zanonero"
+    },
+    {
+      "assetId": "aeebc15e51a7c7b9a18882c16f22d3b1b9ccc46013bcb01ecbdf2ee22ae38013",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "aef8380f5cc9a0236fbb8d3202df5023dd429ff688a5a23aef2ea6faaacf6b8d",
+      "ticker": "OAICC",
+      "fullName": "OAI Crypto Coin "
+    },
+    {
+      "assetId": "af4db669c635be25f86f9fe718662a7a950144aa31f335031fd4c02a646276c1",
+      "ticker": "HoRP",
+      "fullName": "History of RP Fighting"
+    },
+    {
+      "assetId": "af72eeb2b44231c6607926cd2b9fad454e49043a97f98f96f73dd96ea2b70224",
+      "ticker": "WWJD",
+      "fullName": "What Would Jesus Do"
+    },
+    {
+      "assetId": "af9642429da32c80c1f0f9452279c0f29271a9fbb23a553abdafd2d2c60831d1",
+      "ticker": "AND9",
+      "fullName": "Andrew Token 9"
+    },
+    {
+      "assetId": "b00800124b661fa0c9ae6bcfa28609f8af0077acea67ee74562b5d06b81d0259",
+      "ticker": "TEW",
+      "fullName": "The Eternal Watchers"
+    },
+    {
+      "assetId": "b032d96c7b15e39480252293e529f6e4332393af93764413bbabaf573478d453",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name d453#"
+    },
+    {
+      "assetId": "b0420dd68ad5de799a214e44395761ff578766d09b53f535c0a50b8b8a189279",
+      "ticker": "ZDG",
+      "fullName": "Zano Dog"
+    },
+    {
+      "assetId": "b08957661ec7bbb626ca8fe6a562147a06274b1b06290d1cce9ea0766be912ea",
+      "ticker": "OLEXMEME98",
+      "fullName": "OLEXMEME98"
+    },
+    {
+      "assetId": "b0db5c3b4bf19962d382d00971ab6f6e009bc3c6d59a5b39407a8ab70b349075",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "b0deb7bf9a8a26ae16795b421abb973c098196a5a98bf238e82fbb5b702e961c",
+      "ticker": "PeakProsperity",
+      "fullName": "Peak Prosperity"
+    },
+    {
+      "assetId": "b134237ebdf3b2fcc8bd79d218e2936e8ab71eb73647a0f4ca8ce43f228610fc",
+      "ticker": "cUSDT",
+      "fullName": "Confidential USDT"
+    },
+    {
+      "assetId": "b18f3322529a93aa84b48c89d0619a8390f47a406dc2fb4714d91451d001c879",
+      "ticker": "PUP",
+      "fullName": "Puppy Dog"
+    },
+    {
+      "assetId": "b19d3ba1acfac9337a48642c4fa0553cabf89bc822d06c7b0c36a85deaababdf",
+      "ticker": "AVGD",
+      "fullName": "AVGD"
+    },
+    {
+      "assetId": "b1bc8d47bcaf326da5381ad6d26fcc143802dd25f0cefe47f1ce5edb9bcf8336",
+      "ticker": "BLZ",
+      "fullName": "Blaze"
+    },
+    {
+      "assetId": "b1db97bc9fd461d5ca90202f3133495ef889fd27540b60f54f6b2fb26e455648",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "b2775e416dab277d06edf2e42053e7e466607f524837cacc938f59e181c2227c",
+      "ticker": "MPT",
+      "fullName": "Maryland Public Television"
+    },
+    {
+      "assetId": "b30483a12c338b10d776509a3cb18ddea65836c470031cfa4521a2e8679f262a",
+      "ticker": "ZBD",
+      "fullName": "Zano baby doge"
+    },
+    {
+      "assetId": "b3340b3c19192a1865a00aaf8f419bb8212383c6093bb3bab3cf50b24ec61647",
+      "ticker": "#BADASSET#",
+      "fullName": "DP-3-3"
+    },
+    {
+      "assetId": "b37d645e1556eae403963932708dd94560bd0ecbdf639d6bc77c3b531ae3fec4",
+      "ticker": "GERMAN123",
+      "fullName": "GERMAN123"
+    },
+    {
+      "assetId": "b403d1cafa24889319139146647566543c3d4dc4d376431b794ef5fc3d589d5c",
+      "ticker": "HOLY",
+      "fullName": "Jesus Piece"
+    },
+    {
+      "assetId": "b4187f1a25693d9d3584a8fdb7a324d607018afe119f5d684f83b2b39f409655",
+      "ticker": "ZX",
+      "fullName": "ZanoX"
+    },
+    {
+      "assetId": "b4f432015f677773f141d590a024fe6ba04e3d99ef635311525b670a5a4ed711",
+      "ticker": "HZQ",
+      "fullName": "Hasrudii Quest"
+    },
+    {
+      "assetId": "b533110f10aeb66c6e02638f045b3e3cf189ec31c91cc19d647bbbec29c25b5c",
+      "ticker": "BBBBB",
+      "fullName": "BBBBB"
+    },
+    {
+      "assetId": "b5367faa5e196cc2c0a05cb221fa075d97ea705f3e182ff3a878f414d0d5f1ce",
+      "ticker": "DTC",
+      "fullName": "Devils token"
+    },
+    {
+      "assetId": "b64766be8e63dc0ca9dbd87cc07ae1c283b1b6891942badfce5bcca6afde6c5a",
+      "ticker": "DP11",
+      "fullName": "#bad asset name 6c5a#"
+    },
+    {
+      "assetId": "b658056e19ed55f3cb999e84f6692f92fad69132fc2deee1e9fe9204d9c99220",
+      "ticker": "TA",
+      "fullName": "Test asset"
+    },
+    {
+      "assetId": "b6c64e14463fb8736ea49791899196f97ce96309a5e04fc24e1a5f62dcd8f423",
+      "ticker": "jfdnvnvkdn777",
+      "fullName": "jfdnvnvkdn777"
+    },
+    {
+      "assetId": "b791a4efa15939ecb5e614d7519eeb37cfe3da0d59d3ca1ef5ff66fe78f1ab0c",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "b90184cd4632350a88b7d74ab31162cca5ca4010ed5d2030dab2faeda50d830a",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "b95b5ba9110140788c22883436b825f86e93624064de1d86d07dc8277f38f4bf",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "b9699c2dc68e5917ec21981d323a515bbe15dbd19894d7407417e4059a465b37",
+      "ticker": "ALSC",
+      "fullName": "AliasCoin"
+    },
+    {
+      "assetId": "b96c2b55475cee9e79af6e8c8f16b59e2026aa8899f6e786b762f2fc6fe337f6",
+      "ticker": "ARMED",
+      "fullName": "ARMED Reborn"
+    },
+    {
+      "assetId": "b981fab956cacd89c31d3f3003337a8edad5739cd853aafc233223b380a5331b",
+      "ticker": "ROX",
+      "fullName": "Zyrox"
+    },
+    {
+      "assetId": "b9f9c1174a173b7de17740196ba08c5321469506680fdc94dd5747f0ddc90bc3",
+      "ticker": "ZANO",
+      "fullName": "Zano"
+    },
+    {
+      "assetId": "b9ff6db63e83f347b757d2701c1fd0c6a96621682bcb0da3d79bff02e7c36990",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 6990#"
+    },
+    {
+      "assetId": "ba09e76d1d33fe77af7d93bf8f3ca2e44852ad0060334118371d0ef765e411a1",
+      "ticker": "BTC",
+      "fullName": "Bitcoin"
+    },
+    {
+      "assetId": "baccd1c4508171fcc73111668dd67154739f344d9aca79a4c9a795f2666a393a",
+      "ticker": "CBDC",
+      "fullName": "FedWoW"
+    },
+    {
+      "assetId": "bace41a05fe30875173420073e5068683dc3b1bc797be8d38936ce72b75de473",
+      "ticker": "AND11",
+      "fullName": "ANdrew Token 11"
+    },
+    {
+      "assetId": "bae63c1980460754728f4b42460294b919e21d4c50b233889b638d304c9ea428",
+      "ticker": "SuperPuperCoin",
+      "fullName": "SuperPuperCoin"
+    },
+    {
+      "assetId": "bb585d3d5f8ad5b50177ef848427ba290f386957652bdfc471725da2eca22136",
+      "ticker": "50052",
+      "fullName": "MetaHuman50052"
+    },
+    {
+      "assetId": "bbacfc42df4017a313950d384742eb073945ba115747c2c7b89f4bec8e4328d1",
+      "ticker": "MDT",
+      "fullName": "Morpheus Dev Token"
+    },
+    {
+      "assetId": "bd790ee95ebdce023d95c6770490715ff8101a0edf58a259796303f4b6109123",
+      "ticker": "VALEK",
+      "fullName": "Valek"
+    },
+    {
+      "assetId": "bde4338747a0de09881a024af3167e403e4f5d70e64348294607fbc73fd720f6",
+      "ticker": "Kawa",
+      "fullName": "Kawardeep"
+    },
+    {
+      "assetId": "bde51cccace9373f7fef75eab7ff80ac936ab12b3c7d46e00282e8c5fe0842b6",
+      "ticker": "NEO",
+      "fullName": "Next Era Organization"
+    },
+    {
+      "assetId": "be1522d19f5dd7b2db7218b7fb2a12dc5e2312058327f9ee0d8e8b30f27fa576",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "be251a949b2568d6079f22f09f3c5b319e04e6b14734c0e41410db6ad5c73361",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "be9d6ab2533f48b5fd7323595ffd513eff7117a9fda49af9c30f661dd3a578e6",
+      "ticker": "XOXOXO",
+      "fullName": "xoxoxo"
+    },
+    {
+      "assetId": "bea8e16a9464aa923676f3824260b39be5aea8a2310530c99911d1356fb59b34",
+      "ticker": "THY",
+      "fullName": "Test for harry "
+    },
+    {
+      "assetId": "bed14089c226691dea26b3f6de797b807c3eb330ef4456a7b549ae25d4c981f8",
+      "ticker": "PRL",
+      "fullName": "Pearls"
+    },
+    {
+      "assetId": "bf52ee105f6f0c4b6c2ddb13ac41bd0e4a473da8976cd224fac4016f383c5248",
+      "ticker": "DTP",
+      "fullName": "DonaldTrump"
+    },
+    {
+      "assetId": "bf8c8666a89e5d6b2eccc3fd6c27b938fa6f88f59e7c3e8300260d8e19648c0e",
+      "ticker": "MGA",
+      "fullName": "Martial Garrison Association"
+    },
+    {
+      "assetId": "bfa6609a94e39f418d9adb000f89edc7bd180fd120f1cd272201220e3070fb4f",
+      "ticker": "TONX",
+      "fullName": "TONX"
+    },
+    {
+      "assetId": "c01937ea33db6c5823f758827dc0c77403c3f1b51d4192698f6f1db12957a552",
+      "ticker": "CAT",
+      "fullName": "INT"
+    },
+    {
+      "assetId": "c02ce425377eadb3e4ba156a09bcea0ab5b6e8f7026913ec42275dd401b12713",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "c053a2703ce1185696a21de6558f5e1c9f2f5ba0536a6371ed85a43c4b68731d",
+      "ticker": "USDZ",
+      "fullName": "USD Zano"
+    },
+    {
+      "assetId": "c1a6b8b68306ca136236b45ddab0cfa2ed8075833d8f946047c108b010ff664a",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "c20a196fb2275d1821d502b099fdac859401aceace899b80abeed3469c283e80",
+      "ticker": "ETHX",
+      "fullName": "ETHX"
+    },
+    {
+      "assetId": "c2431d6abd0e665874a7902231ff5a3f32829a504817160182e74c4e468f2873",
+      "ticker": "DIN",
+      "fullName": "Dinar"
+    },
+    {
+      "assetId": "c2591cfe2073a4718fd3a42943c9d77271dee80e1b507c3b5a7e47b4712b0ac9",
+      "ticker": "ZWIF",
+      "fullName": "ZANO WITH HAT"
+    },
+    {
+      "assetId": "c25f806aea55dfc76a74ea6b1567c1f23a5ec7e68668537926ee14d2261a4509",
+      "ticker": "FREEROGER",
+      "fullName": "FREEROGER"
+    },
+    {
+      "assetId": "c26d4384974a16bda7170c548a05a99707a5f0acec0629863b9d109dab56b23d",
+      "ticker": "CAT",
+      "fullName": "Eat The Cat"
+    },
+    {
+      "assetId": "c2b2a5c4e4461f2d78a916b03c1124fa0cef7f6979bf282a86945be87554a85f",
+      "ticker": "LD",
+      "fullName": "LeszekDollar"
+    },
+    {
+      "assetId": "c39a772c4a3ad3ce4f3768e928ccefe7da67a2338c2a108a1915a15a1a3c211d",
+      "ticker": "RawMilk",
+      "fullName": "Raw Milk"
+    },
+    {
+      "assetId": "c53305e194abf9ccfc8acc09670c393f384b44f07a8bea8e170f7a66668e529e",
+      "ticker": "FFF",
+      "fullName": "fff"
+    },
+    {
+      "assetId": "c53cdec49efc0f05046b602a4bcf21fa2bdf8929d5f5ecd668f73d074ad2ff4a",
+      "ticker": "ICLD",
+      "fullName": "Icloud"
+    },
+    {
+      "assetId": "c5617266bb8bc6700054fff55bc41b6ce02ce3e9f5774ed7f1d9697231bb4f1b",
+      "ticker": "FAM",
+      "fullName": "FAMILY"
+    },
+    {
+      "assetId": "c5a4d216675c3a2ea69bac06a46c8e73f9aac9c5b6f4278c068d63996ee6130d",
+      "ticker": "CRUX",
+      "fullName": "CRUX!"
+    },
+    {
+      "assetId": "c5fa63a5432e26759d7eaf54ff9be190e9d1673bee6d12540e36747c82fc1fe2",
+      "ticker": "DOG",
+      "fullName": "#bad asset name 1fe2#"
+    },
+    {
+      "assetId": "c63fd2a58bbfd91796df9590358bb3d54d0620cde3d1d4e4baa09f9a4511d198",
+      "ticker": "quest",
+      "fullName": "quest"
+    },
+    {
+      "assetId": "c65b918b949a320c2ff5a9934b36d8737caed4aaf6815f4ccbdc41f501cc9ca6",
+      "ticker": "CAPY",
+      "fullName": "Capybara"
+    },
+    {
+      "assetId": "c6ce0751cdf5c1acd66c98283f21a444ecd2fad1e1987e04d1843d9cad0879ce",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "c6ee72c0c9e3c44047bbec26ff2d3c3a35d7f5bc50298773f36c6ae426000445",
+      "ticker": "Snowden",
+      "fullName": "Pardon Edward Snowden"
+    },
+    {
+      "assetId": "c79c7efabe54edeb30083a9fcfea2bc12228e7514b9a0b490b4c1f50b695d1c4",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "c7ee1c6c914ef061b4bd00fa2744f8fe1497961c827545c5e86c0e28ad95a948",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "c7efe673bba87d5e10c2cc176bbf16756418bba7dd48383a50318521563650d3",
+      "ticker": "EM",
+      "fullName": "Emerie"
+    },
+    {
+      "assetId": "c8eb34674004ff3ba634cb5cc5e8281a5958026f6f916243b4c0158dbce84826",
+      "ticker": "EZ",
+      "fullName": "Ez Coin"
+    },
+    {
+      "assetId": "c95fc60643664315f94779340811f4029c21c03b9b4fc8b1000a82c4ebd6845e",
+      "ticker": "AN",
+      "fullName": "Antics Token "
+    },
+    {
+      "assetId": "c97497c2b14c23855fd76c584f69432d2f1ab43c7789b37769a833b1b8b284f7",
+      "ticker": "ZAIC",
+      "fullName": "ZanoAI Coin "
+    },
+    {
+      "assetId": "c9ea402241d98b6b61e4acaf8698d4aa2fd5ae7e8f421df2ce85e25396197007",
+      "ticker": "GODEL",
+      "fullName": "Godel Terminal"
+    },
+    {
+      "assetId": "ca1818007f8fdcfd400d5fcf85161d01750bb92c2027460dbb72966e61430a4f",
+      "ticker": "DC9",
+      "fullName": "DecPoint9"
+    },
+    {
+      "assetId": "ca72242f49bd0cecde524d78588db63c5acf03a762ab591227fc3ac1aa645d51",
+      "ticker": "PLNC",
+      "fullName": "PulseLN Common Token"
+    },
+    {
+      "assetId": "ca7eb9ff455f84e18dfcfb29fd06578fb227fbbaee1455775c6f7cddbdfec86d",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name c86d#"
+    },
+    {
+      "assetId": "cabe79aca9b34344ed4ebbb3a9386d0454cdf36e4bfd44414c0b0168b1778f48",
+      "ticker": "CUROTO",
+      "fullName": "CUROTO"
+    },
+    {
+      "assetId": "cada6436d8cdaf9d9a84bd914e4577aebd0d452ae60aa4688202859a12786520",
+      "ticker": "3Ltest",
+      "fullName": "3Ltest"
+    },
+    {
+      "assetId": "cae8e5fdd27ecf5d957b42f7390b09d53a1c5119572cdf85bc8a0a5acb2b9117",
+      "ticker": "Zano",
+      "fullName": "Zano"
+    },
+    {
+      "assetId": "caeb4e7403270b5dada250f1006ab35bb2e9ac6fc28bda99a6e03ddf0da2a574",
+      "ticker": "ZEN",
+      "fullName": "Zeneca "
+    },
+    {
+      "assetId": "caf23ebb51957937c902dfac19b754fb375a859691185939154edcf54e6edd4c",
+      "ticker": "TC",
+      "fullName": "TigerCoin"
+    },
+    {
+      "assetId": "caf6cae6b2e99100157d1efa2f1e0d2d216329fbd61e0a9f3139dd14dad8db5b",
+      "ticker": "dbAi",
+      "fullName": "abAI Services Inc"
+    },
+    {
+      "assetId": "cb873acd535801eff060ddd4472cfaaf9c55c25f756f91281fde1205da47a5d2",
+      "ticker": "TEST",
+      "fullName": "TEST"
+    },
+    {
+      "assetId": "cba47ca6209bdf3312d46041e6638deae55fd5d59344b2fd9bfcd7ea894a8e9b",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 8e9b#"
+    },
+    {
+      "assetId": "cba865d11a24c9058eedf2fae627fcf95f32e976a5b3308c643d4c410d0aca24",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "cbe0323b364fea9e5062e9447baab1fc1d6848218f3e3def8135e45f8c900f8c",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "cc5bbf08ca63b31431382ed96adbc0d10e58f026e3788b3b9849d9519b6b0de8",
+      "ticker": "MET",
+      "fullName": "Meet Up"
+    },
+    {
+      "assetId": "cc9e1252db736bbd73a50013f0276917b26e3385856c94d26e8237bccf7498df",
+      "ticker": "tes",
+      "fullName": "Test token"
+    },
+    {
+      "assetId": "ccf2f00cd30a99965a7f5c13bb7de9f9220398d053937cd13496c10b7c6dea39",
+      "ticker": "PROB",
+      "fullName": "Problems"
+    },
+    {
+      "assetId": "cda5ce0bca164ac8572c3d16fc00ae2370e75842e426c65e53fb32b15f3b4fd0",
+      "ticker": "ZBTC",
+      "fullName": "ZanoBitcoin"
+    },
+    {
+      "assetId": "cdf747c03972347d397734a5cc3daae25c2f0d816809b317161e67b31a6370c8",
+      "ticker": "MDM",
+      "fullName": "MDM Token"
+    },
+    {
+      "assetId": "ce0a90e123f9b2f106297611f24ca8d4782fe7a97b44c2108a04cdde71586bc5",
+      "ticker": "PTGS",
+      "fullName": "Peer Things"
+    },
+    {
+      "assetId": "ce1c90c7d1dfb89773a3b6a6ff344219e1f83dcb4deca8ddc3ebcc36e17e19c0",
+      "ticker": "nurudeen",
+      "fullName": "Ismaila Nurudeen"
+    },
+    {
+      "assetId": "ce82e4e543875d496ce244b23be06c785cd9a6aacf31330fa13fdb87aa54c596",
+      "ticker": "CA",
+      "fullName": "Confidential Army"
+    },
+    {
+      "assetId": "ceec32966f0a56a1b70db389a9f75ee3ac6e7ae41b92f29c0c4af95fdb887701",
+      "ticker": "Trix",
+      "fullName": "TrinaCoin"
+    },
+    {
+      "assetId": "cf3d5e168527d6194b12b8165be136e2be824569762875442039200dd66fe0cf",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "cf4f408e69f520f25eaee55e8482d86e5c6b2f521722be7c5c86d70fc3fb0615",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "cf58b89304b7cfbe3ba26abbba7be34df8014289c5296192618af3189e328b41",
+      "ticker": "WTC",
+      "fullName": "Whitecoin"
+    },
+    {
+      "assetId": "cf9365a0c70dc8c15975a825d2881a2ee95ed192ec0e8ad4421c37d4d66888b9",
+      "ticker": "ZPR",
+      "fullName": "The Zephano Protocol"
+    },
+    {
+      "assetId": "cf9db195fa743411e019c7d320b10d03e9045ec1f93c568acfc1bd2a19cb5d2a",
+      "ticker": "ZNOOP",
+      "fullName": "znoop zoggy zog token"
+    },
+    {
+      "assetId": "cfafd3db5966d62d4b8055e5f6925dbfa324bb81fe0bc24f10f5a2d480ec9bdc",
+      "ticker": "3NM",
+      "fullName": "3Y3 N33D MON3Y"
+    },
+    {
+      "assetId": "d019e07fc7d6425addb34879ad557ca1c6dbc64b27a5a1955f2e7fedbb23015a",
+      "ticker": "Pug2",
+      "fullName": "Pug2"
+    },
+    {
+      "assetId": "d03698b5ad97407b4045b9b6299df894f4788c4bf954581e73e9d5792018903a",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "d03fb8429e84915a9ece062cd980cbd4b6c1d3b119956c5caacefc5b5fd3ee3d",
+      "ticker": "TEST",
+      "fullName": "TEST"
+    },
+    {
+      "assetId": "d093c70d8265ef7665c7a9c2f42ea1d379a183987bba388da0f0a5c9a106bf0c",
+      "ticker": "AFM",
+      "fullName": "BWI2 Amnesty"
+    },
+    {
+      "assetId": "d0942171e0cbda8e981cb767e7629efd4fcb4d8e2d883cd8a0651e3ff0ec6e66",
+      "ticker": "TRK",
+      "fullName": "The Turk"
+    },
+    {
+      "assetId": "d098614f86f72891f5acc3fc5d760bd027c57dbedc8440afef698f3c15d7f1f5",
+      "ticker": "ETHX",
+      "fullName": "ETHX"
+    },
+    {
+      "assetId": "d12b3df5299b0ac3d4dbe7a29ea76c6201bcad1c6e056cec2136a9876d25f519",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "d185d8246f4926f5fc15b2b560d63150dd163132f16c0688d9414692616aa73c",
+      "ticker": "MANGO",
+      "fullName": "Mister Mangosteen"
+    },
+    {
+      "assetId": "d2246af6343d0172d8c83679405889029581af8cf7ae15c88e0f4875a59a1294",
+      "ticker": "ZNO",
+      "fullName": "Zanero"
+    },
+    {
+      "assetId": "d233e635306f321391fdb7ad01de40616b8922e4df9f8c2d2f59e424531513d1",
+      "ticker": "420",
+      "fullName": "#bad asset name 13d1#"
+    },
+    {
+      "assetId": "d2a882f214ebbb29dbd55c16d04ab07c2bfc0c78aade14037f60883c8a34d1ca",
+      "ticker": "PLN",
+      "fullName": "PolyLolyNanogon"
+    },
+    {
+      "assetId": "d30a298e28497f0e501db3c6d2bab43cbee81296d28511b634ba060853d5708c",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 708c#"
+    },
+    {
+      "assetId": "d3998648c2d47c3d8c1d4abe04fbdac76e6043be3f1c37d75695b6d452af15f1",
+      "ticker": "MYCOIN",
+      "fullName": "MY FIRST COIN"
+    },
+    {
+      "assetId": "d3b68cc48c174291a1329f33de9a884a06f49c4484c50b29291ca73bcf9175f8",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 75f8#"
+    },
+    {
+      "assetId": "d3d4e860305f0809be21fced6cb4f4761ced49ca547475e8f49fc1174284e3dd",
+      "ticker": "Peep",
+      "fullName": "Peep"
+    },
+    {
+      "assetId": "d405bd951ef38afeff86d2702d33ca5b00fcd2e92f1e482c72492334d034b0f0",
+      "ticker": "OuiOui",
+      "fullName": "Pepe Oui Oui"
+    },
+    {
+      "assetId": "d4e776c8841854ee830c6753231b5cd5be66746a443621c614a6ed81bc6fb530",
+      "ticker": "MMMCOOKIES",
+      "fullName": "Mint Chip Cookies"
+    },
+    {
+      "assetId": "d57d5ae0f53a17b011d82e68459a19bd9734b2097eabf6c4a6b5497a431fdc33",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "d5f661929937370d17e1ea29e6b97178dd462c776ad5c13e1696c00b1a76cd76",
+      "ticker": "CHHAY",
+      "fullName": "Chhay"
+    },
+    {
+      "assetId": "d6d161c0c80e1de30aa340d8086c60e5ffac85d254e3f8ec713c07db75880715",
+      "ticker": "ASE",
+      "fullName": "Assemble"
+    },
+    {
+      "assetId": "d6e0c1494e156306bf347c4f72c63b6cd294e1549af4c60fd0eeadd7ebcaf3ec",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "d7446d9f8b52c37d2f165edbc5e051b5101ab360b907ae01d3193954714df7bf",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name f7bf#"
+    },
+    {
+      "assetId": "d74cc4ca7fdd123468caa51a643fc4dc65ff5a00e5b52d30bf3185e55307b42c",
+      "ticker": "MallamB",
+      "fullName": "Ibrahim "
+    },
+    {
+      "assetId": "d7c29f983e3a5fb9fac963579b9b6012cfabe78598d5ebabfd2a462dc464afb8",
+      "ticker": "TESTTTT",
+      "fullName": "Test tokennnn"
+    },
+    {
+      "assetId": "d7e415f55e65b263cf5015459e0c8ab2533bd326ed5fe5bcd0a171a24ddbe531",
+      "ticker": "OBOTS",
+      "fullName": "obotcaleb"
+    },
+    {
+      "assetId": "d88e2d363b55216609c628c1fb996b6b85bd0db140c7132fb4370f1e72875d37",
+      "ticker": "FLOKI",
+      "fullName": "Floki on Zano"
+    },
+    {
+      "assetId": "d8bd6e8fb12b3677b1b441e8fe4ac30589ba2f6d32e507c106117aef7439ca41",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "d8d72ebac3db5ca2ceeda5842de6b760af506c6ef83f5c394446cd75ac760c2a",
+      "ticker": "EDEN",
+      "fullName": "Eden"
+    },
+    {
+      "assetId": "d8efbd8bf8e3c0ee41ab22b66504827c24d07ea14eb40c7b3cde63298e8f3f1e",
+      "ticker": "LOVE",
+      "fullName": "Lovera Love 4 Zano"
+    },
+    {
+      "assetId": "d99a9725e7c8da1ee36f8e3c6ce40a41f9d08bef683e3673c6764582dc209660",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "d9b0ccc0561baa650976406202f1349b5d0a6c05bae81ad3dcb69be166230b9d",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "d9c59291fa613392a1a8ac719062e47803dbaee3c0a641e7faeba3d700ae85e1",
+      "ticker": "test",
+      "fullName": "tTt"
+    },
+    {
+      "assetId": "d9f7342ada460109424d5a4567a137d3a9962a7888d72a5f000c89b283e51608",
+      "ticker": "HEALTH",
+      "fullName": "Health"
+    },
+    {
+      "assetId": "da2783718268699e6322d39148338f2ef0310a9faff8f233ac4f26b9a7a956da",
+      "ticker": "CLOAK",
+      "fullName": "CLOAK"
+    },
+    {
+      "assetId": "daf059c934482f7be90c9ff718ed057277a3e1a140fb78f67dca936d540988f4",
+      "ticker": "KV",
+      "fullName": "Kavanagh"
+    },
+    {
+      "assetId": "db8594cd37261b64a1cd3d29484480569f2a58eb75cf7741fc1c6d07894012e3",
+      "ticker": "RPG",
+      "fullName": "Role Playing Game"
+    },
+    {
+      "assetId": "dc95cc0b8a44ee2457670a0aa6ff25105339d76cc714d56cbac7998e847762b7",
+      "ticker": "HKD",
+      "fullName": "Honk Kong Dollar"
+    },
+    {
+      "assetId": "dcc36ce9a48ab307f29d95f03fdcc1a1f25609d7fca3cce3d4743a44a023488c",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "dcd2d70dcd70df64fcf276dcc05b944cb308cc8cb6e9ac2e9512f661e0d548cc",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "ddc7235bd106d2850816e80c0ca1314503e5454992510ed9d5486a7efe0efff1",
+      "ticker": "FreeRoss",
+      "fullName": "Free Ross Ulbricht "
+    },
+    {
+      "assetId": "ded4bc5c154d03885238025e103c408e24e3c2b49cc71963cfb0d1f8c51e5de5",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "df066ec1a0fc5156bab9ff39fc1df58fbd38ebf396f4f2c3e02367cd727ce245",
+      "ticker": "RKZ",
+      "fullName": "RACKZ"
+    },
+    {
+      "assetId": "df38f1a4e1c93214b4214bd007632caf7073e008843e28e361ee3cf91e8c64c0",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "dfb1c149e252996b0e635f3852d2bec6f5b6fb161329f6b73adf549d26b1af4b",
+      "ticker": "Wikileaks",
+      "fullName": "Wikileaks"
+    },
+    {
+      "assetId": "e05e68a796433f85a15a01cdd2e849284b789805055799638093ee3601d8a77a",
+      "ticker": "TrUSD",
+      "fullName": "Trustless Union USD"
+    },
+    {
+      "assetId": "e07d9df1f8d63310db9ee8b68ddd419e92c5c6c36379a7ce83ed9799d7a36dbb",
+      "ticker": "PrivaCy",
+      "fullName": "PrvCy"
+    },
+    {
+      "assetId": "e07decbc876f9713f178a848d962c78e9dc0671c4ac9840997341cb03b8dc924",
+      "ticker": "JDN",
+      "fullName": "JARDON"
+    },
+    {
+      "assetId": "e092a4f32ecd81f08f1cef2f608be9858850aa0626ae2d63230da3802e3cc5cc",
+      "ticker": "FIELD",
+      "fullName": "Chester Cloverfield"
+    },
+    {
+      "assetId": "e0ca557249715c5c8f3066f63f2c883eb275f8e98b5ee68ccb9e30572ff89c02",
+      "ticker": "ccghbbbjj",
+      "fullName": "fgcgvbv"
+    },
+    {
+      "assetId": "e16fb535f6170397792e2593b72f50b9315188eedc7f6591966e24c07714fb31",
+      "ticker": "LLM",
+      "fullName": "Liberland Marina"
+    },
+    {
+      "assetId": "e18f6c8a9b1edd32a91f3f48e370e9b853803a295c8f5b821a9c16a1e158634e",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "e1da4e508629c5f87c14c7b464486a7a7962c5cf2aa18d4e85cdfc296cea3ae3",
+      "ticker": "MYTKN",
+      "fullName": "my token test"
+    },
+    {
+      "assetId": "e26ce8ad22dc1ec878a865dd24ad5bdd14140f806efebad3b237b006621b9752",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 9752#"
+    },
+    {
+      "assetId": "e33b74640a1f1fcbd0707260c25f0c83fb0928d30fa6f3f9caf911d0ce3ff8fa",
+      "ticker": "MS",
+      "fullName": "Muhammed salihu "
+    },
+    {
+      "assetId": "e3c70883b81262fce893bd75666450838649847c0a5d598906ec1ef7a98d554c",
+      "ticker": "DUBZ",
+      "fullName": "Dubz "
+    },
+    {
+      "assetId": "e437597a2b328d8308ab1e90ff25fb83969aae1129a837af2de9a0863fd6da51",
+      "ticker": "BankRun",
+      "fullName": "Bank Run "
+    },
+    {
+      "assetId": "e49d16b747d57d17acd71dd7d866877c6a3635238f7d4bf387585ee9606242a5",
+      "ticker": "DPC",
+      "fullName": "Deep Coin"
+    },
+    {
+      "assetId": "e4e6c96abc77fd066182c13651e722b1bf696c9b81046d976b4e8fa617ac14a0",
+      "ticker": "MC",
+      "fullName": "Moro City"
+    },
+    {
+      "assetId": "e4f550161a5d98754ed15ee39b6ffc976a604993ea196b9e06c3a16b7ebb9222",
+      "ticker": "CTL",
+      "fullName": "CITADEL"
+    },
+    {
+      "assetId": "e5a89525f8ed90b509e971a9052e26a8d7cead66acd09c8b4b7126a923ef810e",
+      "ticker": "ISG",
+      "fullName": "Imanskinglow "
+    },
+    {
+      "assetId": "e6074063aa9b52b1e4802fba182ceaf1e2ffffe9a3872dc0faa11c6c0aa1d418",
+      "ticker": "BANDIT",
+      "fullName": "d6329b5b1f7c0805b5c345f4957554002a2f557845f64d7645dae0e051a6498a"
+    },
+    {
+      "assetId": "e61b95ef359af810461d806107b0be36e62d2b4de3b7f7c08a9aaf991f5df4dd",
+      "ticker": "BnA",
+      "fullName": "BnAf"
+    },
+    {
+      "assetId": "e65b6a56f18f0f3655f6cafa4acbbe4f72ad39fdf965f84e737be5cc4b83b035",
+      "ticker": "BARBIE",
+      "fullName": "Barbie"
+    },
+    {
+      "assetId": "e6e55de996b24424f11c1102659451901de6df912705df442cd4d55ce2879be8",
+      "ticker": "tux",
+      "fullName": "tuxpizza"
+    },
+    {
+      "assetId": "e79e2fee9838d5e4da302b2559635dcd4df07d8aabd0063759029ae4216b98a1",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "e7a0f38114ef3c4abf13915d74e864567560b4c31ba7a2c77b39721d510740c2",
+      "ticker": "HUSH",
+      "fullName": "Hush Your Money"
+    },
+    {
+      "assetId": "e7eda8b519cd54f385102e4e146569a7e1c15d4c887874a02cc5f17b1fdbad50",
+      "ticker": "CNL",
+      "fullName": "Carnal"
+    },
+    {
+      "assetId": "e807a7bb0e4b97d41933638c238b83220e1433e8e52e84ea8a5fe9506ee934d5",
+      "ticker": "ZLD",
+      "fullName": "Zano Limited "
+    },
+    {
+      "assetId": "e82da72da83fa458ed23a270ca9ebb892efd431d140f8edafa1ee4dc16e0de56",
+      "ticker": "Excel",
+      "fullName": "Rotimi Excel "
+    },
+    {
+      "assetId": "e883511fa2421157e0700dcf5ae518a48b2b8de7ef9523ada964f73d6bcc770d",
+      "ticker": "MSN",
+      "fullName": "msn"
+    },
+    {
+      "assetId": "e88c98e05a0236fe25f58c929a109f50c66e88aaf27f752e787d74e0a5701654",
+      "ticker": "TETETESTTET",
+      "fullName": "1yrtyuryyur"
+    },
+    {
+      "assetId": "e8c395cccb242a6c3e49716e9ba5ad10bd306a33217876874546275064e8d91a",
+      "ticker": "fog",
+      "fullName": "Sabellaadamx"
+    },
+    {
+      "assetId": "e8f90f705495a1c08a0ac31284cf2b9ea34971a94b86731c4d84db38fa72bceb",
+      "ticker": "CHANH",
+      "fullName": "CHANHDORO"
+    },
+    {
+      "assetId": "e9a636865efa5c51a6897dee103478be1aff0cc4774aeb48931aa45a90522dde",
+      "ticker": "NEWZBT8",
+      "fullName": "newZBT8"
+    },
+    {
+      "assetId": "e9d7c32bfa1c4f5fdb5ba6bb2b48ece9bfd320d057bc02a94b0b5119cfca99ea",
+      "ticker": "CATZ",
+      "fullName": "ZanoCatZ"
+    },
+    {
+      "assetId": "ea50cc1ba2e96aa8aa6007254bc1f2aa7a2f987f625fc6f13d973c0ae9a9390d",
+      "ticker": "WC",
+      "fullName": "Wire Coin"
+    },
+    {
+      "assetId": "ea98ba30b8966ecf577f4f5337f0076afdd602270a1c77e26285d3bffd199e02",
+      "ticker": "BTC",
+      "fullName": "Bitcoin"
+    },
+    {
+      "assetId": "ead6035530b2d152650af8afb427ac703abef3b78b907673320d6d5cd1d68399",
+      "ticker": "CMQ",
+      "fullName": "Clan MacQueen"
+    },
+    {
+      "assetId": "eb1109e595324a013cdb8c16d1e81fb8a9da4e5b66aaf854fb78229a5ff108c0",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "eb791eb376bdaf9c05f2e60f5cef031004902d246764e07c292ce298df973adf",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 3adf#"
+    },
+    {
+      "assetId": "eb9410d6b8e1c9e9900fa8ef24e603a341db598983b0a2a859a55056050b6f54",
+      "ticker": "ZBT",
+      "fullName": "ZBT"
+    },
+    {
+      "assetId": "eb9731f63359764582e0d214923d0235a565c6f95e402aba81f7face151ed2bf",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "ebd540be26f3e770e37cbec382320bc48bbe3a8ea004c06bcf4082d079fe1d4b",
+      "ticker": "SWK",
+      "fullName": "Sex Work"
+    },
+    {
+      "assetId": "ebe2bfa8b40954e0c7b3336a46e0039fc14750738819ec56b79d20f19a691c24",
+      "ticker": "VGA",
+      "fullName": "Vega"
+    },
+    {
+      "assetId": "ebe73a087634802f34098df2c83adfb114a834bd9bca9ab0625ac9698f949c69",
+      "ticker": "INKS",
+      "fullName": "InkShadow"
+    },
+    {
+      "assetId": "ebee58852a491ba76ad1feea2a5a8d785579b90953f5b74f59aa98e6ddf469c0",
+      "ticker": "MDMV",
+      "fullName": "MDM Ventures"
+    },
+    {
+      "assetId": "ebf236b7105f0b7dbe3d4d09e22dcbd2ad24751a218e2c8bd5efcbf26d4305d1",
+      "ticker": "TEST3",
+      "fullName": "Test token"
+    },
+    {
+      "assetId": "ebfec725f3fe25da08a0159048e66ed549f3258a5c04f186bc5fec0a7171327e",
+      "ticker": "testo",
+      "fullName": "testo"
+    },
+    {
+      "assetId": "ec97431039b6b43991636b13b0f666bccc800ecb3643c75f087734e3feaafdef",
+      "ticker": "RTX",
+      "fullName": "Rations"
+    },
+    {
+      "assetId": "eca75d1f505471ff760ae2dd61038c3bf0220738ac2b66e98203143a969ba8bb",
+      "ticker": "Nur",
+      "fullName": "Nuvor "
+    },
+    {
+      "assetId": "ecc35d07d47914ce45eedc94a5771b1ea7f6f23d28b792174d5939fe453f13a3",
+      "ticker": "#BADASSET#",
+      "fullName": "1776 CONTINENTAL CURRENCY COIN"
+    },
+    {
+      "assetId": "ececb5303cf1c0304ba2fbb105c6b2bae5c639728365fa072d4b1bd2a13d5181",
+      "ticker": "PB",
+      "fullName": "Popeblack"
+    },
+    {
+      "assetId": "ed04be725fe091a759d37188c424a9c7dd2f0b578c196cb0780a18c7e694c5b9",
+      "ticker": "ABfc",
+      "fullName": "Alberta Free Coin"
+    },
+    {
+      "assetId": "ed0e1dba709a975f0cd7f5cb3b1e957641547023ffa33a418241e9d7aa182605",
+      "ticker": "AD",
+      "fullName": "Alternative Dimensions"
+    },
+    {
+      "assetId": "ed105164ee258330d3ff629fb3147e9860ba5997f689334f3433471a43811252",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "ed8a2e2b34e8cebf085139710692a45d4a620b33bb79d78cc5b0a753d43f6b36",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name 6b36#"
+    },
+    {
+      "assetId": "edbfd6ea957073bf1b4087789528294a77c3fa98d0dafe5a632332af1085b291",
+      "ticker": "UBIK",
+      "fullName": "UBIK"
+    },
+    {
+      "assetId": "eddf3ac4a547fe750360fc906a35f51a6e481ba157fada1f8787829524501490",
+      "ticker": "GSC",
+      "fullName": "Gameshock "
+    },
+    {
+      "assetId": "ee1733822326ef2f40ed74c89b6440d20efa5c87f8b9f72f272f96860885de9d",
+      "ticker": "YR",
+      "fullName": "yaro"
+    },
+    {
+      "assetId": "ee1785f37c0bf3be04c1a6d8635c23fddacb60854d9ea6d7330a442355fc2fb1",
+      "ticker": "PCRN",
+      "fullName": "PRIVACY CORN"
+    },
+    {
+      "assetId": "ee2b7080f3153033f545597c87308dbb229790fbc0bfc7d7bbd7789c146671e2",
+      "ticker": "Zubcoin",
+      "fullName": "Hajara muhammed"
+    },
+    {
+      "assetId": "ee30b4cfba9824ae81ea1b9960d6134903cab304d57b24496c6ce570eefbfbab",
+      "ticker": "DP5",
+      "fullName": "#bad asset name fbab#"
+    },
+    {
+      "assetId": "ee7a76cb91b4a9b088035f963b99f58dee89efc2f85fc6086ddcb4d687a11f63",
+      "ticker": "MGT",
+      "fullName": "Megatoken"
+    },
+    {
+      "assetId": "ee9a2a3ca5d56f2ad505e595b68686f71b31472ae213fe2a25d59bb39e5ace52",
+      "ticker": "GRACE",
+      "fullName": "Amazing Grace"
+    },
+    {
+      "assetId": "ef04208974846cc7636c8a4552a83e1d3e6b803f756929e95616be0186e1a6b2",
+      "ticker": "RH",
+      "fullName": "Rosehaven"
+    },
+    {
+      "assetId": "ef5ff3cc5e8618c6e15f7ffbc8c5d045bfeff9d90f4a1b5cb760aa9d94237204",
+      "ticker": "FRDM",
+      "fullName": "Freedom"
+    },
+    {
+      "assetId": "ef610b3d878daace6f65cef1881b2af6a88b042bf368986911e4d6c94c8054d6",
+      "ticker": "SPB",
+      "fullName": "SpongeBob "
+    },
+    {
+      "assetId": "effc96c0fc5b0ca306d361ec9c7564d96b14f347b0e77d8e54fbdadc60c55140",
+      "ticker": "zar",
+      "fullName": "zarcanum"
+    },
+    {
+      "assetId": "f00dee36f0f3b63a92a85ed9f5c07b9ebd432dab20268332a2db5e0db163f8ce",
+      "ticker": "DBR",
+      "fullName": "De Bellicos Regula"
+    },
+    {
+      "assetId": "f075d42ceb7ee5e3978d5b6424605439ef262e393937c5e163ee76f58d56e3a2",
+      "ticker": "DP7",
+      "fullName": "#bad asset name e3a2#"
+    },
+    {
+      "assetId": "f0c4c917ff441f8c63b9495a07a9d35412df2ba3d24301f1d7d9e44dd53cf917",
+      "ticker": "COS",
+      "fullName": "Cosmic"
+    },
+    {
+      "assetId": "f0c76b1edbf93b2f02e4e3a6c1dc42c6e196170f292c080102908856840ac514",
+      "ticker": "VTB",
+      "fullName": "vtb"
+    },
+    {
+      "assetId": "f0c95fb9afc01aa5d91503d2e3b45f79c5268d03dc73b006ce9c38b61b1bbb2a",
+      "ticker": "9776554444577",
+      "fullName": "ali"
+    },
+    {
+      "assetId": "f0ced9d7eb5175a432c8427741f7fe2e1dbf82385fa8ec284fe8b92072c74c8d",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "f1c0d13a39c79d4464062d29b8ed4e5287bc9b44217f66de87d2e34a1a8515d5",
+      "ticker": "NFT",
+      "fullName": "Non Fungible Token"
+    },
+    {
+      "assetId": "f2a1ad3847723dca0b858024beb03c70a45ac940360799f080f0467edb032f10",
+      "ticker": "DP12",
+      "fullName": "#bad asset name 2f10#"
+    },
+    {
+      "assetId": "f2e4982f4d4b3bd9fcd66b206230f211d07fe47aadf7d3ce9df0201e67267b83",
+      "ticker": "ACP",
+      "fullName": "airdropcityproo"
+    },
+    {
+      "assetId": "f2ee7058423884105a45fdfe930a37e522862aedcb65707acfbcfbc9f1c238d9",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "f3729c2d83bc15496c36996c2ac45ecb64b08ad37e454f9fb7c57f84411f6056",
+      "ticker": "TRZ",
+      "fullName": "Tranz"
+    },
+    {
+      "assetId": "f377c79a12d3950f127a044f89ec3db16904422dbbf82208a91f962ee5ce6823",
+      "ticker": "#BADASSET#",
+      "fullName": "42kkcoins"
+    },
+    {
+      "assetId": "f38e4cade53f2be97de6bcf00b3cb7f9e41d967f4dee7db4a3b623643b735f56",
+      "ticker": "RM",
+      "fullName": "RMueezdeen "
+    },
+    {
+      "assetId": "f38e50ea1bd91be877bf097b9143486df496daf91fda0a1ae09f5ffcbe3a7cb7",
+      "ticker": "EURZ",
+      "fullName": "Euro Backed Privacy Token "
+    },
+    {
+      "assetId": "f3be46ccd46d89951b3a41b82883709a315457d0d0b4224ed47589604e32e789",
+      "ticker": "YT",
+      "fullName": "Youtube token"
+    },
+    {
+      "assetId": "f3ca38bf3c128438b2daf6c144ec6c6b7996bdb4d5bb5e8c31e1de54e6e33da5",
+      "ticker": "PIT",
+      "fullName": "Piotta "
+    },
+    {
+      "assetId": "f42cafe9ae989e8395d063e027eca3cd08bfdfd5cec86c7eac4a2022d0bb9eb6",
+      "ticker": "ZT",
+      "fullName": "Zano Tacos inc"
+    },
+    {
+      "assetId": "f522a1b97c785047a6674dccacefbdad94c4141f32cebb6419e8064dd58a49b4",
+      "ticker": "Za",
+      "fullName": "Zanoski"
+    },
+    {
+      "assetId": "f5283984e75b99a088d59e90b5948d2bc1104144ff9dae2b0f73661526ed5a1d",
+      "ticker": "Wt",
+      "fullName": "#bad asset name 5a1d#"
+    },
+    {
+      "assetId": "f5413f195b3347a3822ea6100e4db70f10b34ea0b22822af0ba15258d139fb71",
+      "ticker": "TALLY",
+      "fullName": "Tally Note"
+    },
+    {
+      "assetId": "f56431d1b0760b4ad2fe42983b09e4a0390789679f1d0a4980719c45412bd728",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "f57ad23701229c36948ec00eacd2a4eaec7d353073a5ce33dcc853d558ef2d59",
+      "ticker": "#BADASSET#",
+      "fullName": "18-1"
+    },
+    {
+      "assetId": "f5ccbe955d763ecdeb77c99782cc30170e0f6fe617d8aefbd0274571dbc473dd",
+      "ticker": "#BADASSET#",
+      "fullName": "Goldback Backed Token issued by Nym749271"
+    },
+    {
+      "assetId": "f5e66d1ae441424bafb65d4e2cbe6be4917ccbd413815a42882dbccebc0a1bc8",
+      "ticker": "AND2",
+      "fullName": "andrew asset1"
+    },
+    {
+      "assetId": "f624cd76e93dead990bf3af1d295c74f6945aabf88218a9ab9ae475b21e9c7cd",
+      "ticker": "ALS",
+      "fullName": "ALIES"
+    },
+    {
+      "assetId": "f62b2703292c9aebce0e2e73ede5b4c9a5a4b5ce0a772341dabc041c6cab5a96",
+      "ticker": "ZEASY",
+      "fullName": "ZEASY"
+    },
+    {
+      "assetId": "f668518b0fabd559f2ed5eaf9f83ff3c8e128e99f4545b5dd5cd1f240c3ede58",
+      "ticker": "T1T",
+      "fullName": "T1"
+    },
+    {
+      "assetId": "f6fec7e21e939a7c557e1e66a8e7a8554b346b89c299d955fe92a5faba9ad53e",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "f76dcb789319855da4089de09a3f189c5cf1f75eca434d1152ff36cd228925e5",
+      "ticker": "xUSD",
+      "fullName": "USD xAsset"
+    },
+    {
+      "assetId": "f781ad56104a3c74b24505ac9b2177215c874c08feaed59bdf5cd19a32e4b6fe",
+      "ticker": "VLAD",
+      "fullName": "Vladcoin"
+    },
+    {
+      "assetId": "f78adc4029e1608ce7d5efe7bae89f680eebb615d4a16987d91c63610e5fb3a3",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "f7d6376dcd01783c994441eb9e395571902c5ffa7641098452c36f44ceebefa9",
+      "ticker": "Obs",
+      "fullName": "Orbies "
+    },
+    {
+      "assetId": "f86b7100c9e7bc268b68d29c4f34f256d083ab7b764d44b27be1b4f71f03d608",
+      "ticker": "BILLZ",
+      "fullName": "Bills"
+    },
+    {
+      "assetId": "f9081440dec9a09b9ebd3509e0be7ed1eb250f0b2a5498cf4cdc8be26bb98dee",
+      "ticker": "XUKA",
+      "fullName": "XUKADORO"
+    },
+    {
+      "assetId": "f91c15480cc31f460862fe99bcd5fa774fc05226c8f858e0380ab7bdbe08d8a9",
+      "ticker": "OY",
+      "fullName": "O-Y"
+    },
+    {
+      "assetId": "f94850705de2ed1d2fa2a9cc9a516831b4e1140e2648f9b8791aae1c5a993e36",
+      "ticker": "RSE",
+      "fullName": "RhyDin Stock Exchange"
+    },
+    {
+      "assetId": "f9a9c83f7d45059281d07127ea458347c6532557e9ea22ee0f2fc314f544d50d",
+      "ticker": "Royaltee",
+      "fullName": "Uvie Onaidhe"
+    },
+    {
+      "assetId": "f9b1a5dadbc4726470b82c094171d46fead8abf78f9e65094af0eb9cfa680ac6",
+      "ticker": "DMC",
+      "fullName": "Dumb Meme Coin"
+    },
+    {
+      "assetId": "f9c53f75c9ac271640361a99bc33076fabc9298897c933eb4d971b3f252c3f20",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "f9d10eebdcd53845354c309e8888c7cf2bde63681f3d90934f90dc5ec96fba1c",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name ba1c#"
+    },
+    {
+      "assetId": "fa49721ae98a302dffe4e1f6b68ed1ba03ec4030cf538cabee28f15e0cba4182",
+      "ticker": "SX",
+      "fullName": "Satoshium"
+    },
+    {
+      "assetId": "fa6e706fd8a4f8b490cc340ae42d29255ba18687359de64de3792d5c9e56b427",
+      "ticker": "SMK",
+      "fullName": "The SMK"
+    },
+    {
+      "assetId": "fb104380cd2f47cc66f48f64157d2b5e7dc8ee89d48f4073b00ba59bdf26a508",
+      "ticker": "TGCToken",
+      "fullName": "The Greatness Clothing Token"
+    },
+    {
+      "assetId": "fb10b0a4d0f876b1882cafc919633875b27ef15f280bb344fcd4f7328fa18294",
+      "ticker": "zBTC",
+      "fullName": "zano bitcoin"
+    },
+    {
+      "assetId": "fb1ddea088d0ee8270131859e25cd332173a42d4ed991b6f9ff39608e2a29fa2",
+      "ticker": "TORX",
+      "fullName": "TORX Protocol"
+    },
+    {
+      "assetId": "fb5fc81a1cc32684b7fdafe3f26caf270268e1f1df11f7fb9d6a1e3b7b7a5559",
+      "ticker": "UZ",
+      "fullName": "UZAYL"
+    },
+    {
+      "assetId": "fb6187453bc29b276da129016a773fa423910dfa71d4874fcad58b77da7221a5",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "fb6d064a338f23d15fb618bfc75a2e626c45bfa202f79a735a63c462d093b15c",
+      "ticker": "UNCX",
+      "fullName": "UNCX"
+    },
+    {
+      "assetId": "fc105bf6cc10df37904e3f18f00cac5e95fca1151e5d5a1704f68d50a1141552",
+      "ticker": "zCTL",
+      "fullName": "CITADEL"
+    },
+    {
+      "assetId": "fc3f4b3c5a7cd5ad734a8132b2b2d4cfbdfc94a6fd8e7b53ba4c5b43a7efcfda",
+      "ticker": "#BADASSET#",
+      "fullName": "#bad asset name cfda#"
+    },
+    {
+      "assetId": "fc7edd432df16c1e1bf5b7233b5bdaa040c68715b4de24478c9b276082a642a0",
+      "ticker": "CLONE",
+      "fullName": "CLONE"
+    },
+    {
+      "assetId": "fcb5cdd321795b9be9256425a6ba26c96ebe011f645831524289f6ccf3304c90",
+      "ticker": "MA",
+      "fullName": "Millano"
+    },
+    {
+      "assetId": "fcc9b48dc028f2c151aa5d5006d95d01bfea783a528b47d5bd55de2143308ed6",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "fcd938b35336571721fd6ee37361dd761e3285867a9efcc4544533e53e33a40a",
+      "ticker": "GERMAN123",
+      "fullName": "GERMAN123"
+    },
+    {
+      "assetId": "fd538ec8d8edaa65d486706741f69af3581fcc7c5cce0202ed249da629288daf",
+      "ticker": "xSTN",
+      "fullName": "Satan xAsset"
+    },
+    {
+      "assetId": "fdc2ae2045e86aac5028e7c17f13012a0ae754a2f8803285c7ac94f56e95541f",
+      "ticker": "HZJ888",
+      "fullName": ""
+    },
+    {
+      "assetId": "fe62ddaacff0ec7dc1add5d8e316e39107b0118614ce3368735321b85ccbd917",
+      "ticker": "ZRN",
+      "fullName": "Zonation Reserve Note"
+    },
+    {
+      "assetId": "fe64574f7248242397f0af1c5f8e09372eecfd5dfad804b92bbf9115ccf57efe",
+      "ticker": "Richygold",
+      "fullName": "John Racheal "
+    },
+    {
+      "assetId": "fe92509744cc35423f13a50230ddfc5dd65026c75d7643529ad9f7cb9945ed30",
+      "ticker": "ZBTZ",
+      "fullName": "ZBTZ"
+    },
+    {
+      "assetId": "fe93a117302e566f7372c74f7b2376818406412fa63ca319828762bbb58691e7",
+      "ticker": "AND6",
+      "fullName": "Andrew token 6"
+    },
+    {
+      "assetId": "ff14611ddd96c91ac4fe4e0db01bc842a6ef57ede6e2a092a389a79aaf142209",
+      "ticker": "YUII",
+      "fullName": "YUII"
+    },
+    {
+      "assetId": "ff2086a38d2c520aaa79f3d77ac0b8a2f5645c66580bbfac1bdfffdff037eed6",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    },
+    {
+      "assetId": "ff43b91904b7db33847ba5988f14b4cf0139e213c83a320dd6c52ced799a056f",
+      "ticker": "TGN",
+      "fullName": "Terragon"
+    }
+  ]
+}

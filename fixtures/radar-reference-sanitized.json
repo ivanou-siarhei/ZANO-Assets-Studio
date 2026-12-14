@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "observedAt": "2026-12-12T08:20:06.988Z",
+  "sourceRevision": "a92d94e1a26c2accd13558d3145e9e26c9a062af345e1259ad6c4385f08d8044",
+  "sourceCommit": "50eab10a705b6e37b69d8711516c73fa32b3d988",
+  "sourceUrl": "https://github.com/ivanou-siarhei/ZANO_Assets-Radar/blob/50eab10a705b6e37b69d8711516c73fa32b3d988/data/preview-snapshot.json",
+  "trust": "Single-source preview; not independently verified.",
+  "assets": [
+    {
+      "assetId": "000bbf5e428c2220488163ce41e25eaf8d82f77703fd5f058add7d11ed331efc",
+      "ticker": "BLAZE",
+      "fullName": "BLAZE"
+    },
+    {
+      "assetId": "005121b28c23935cd2516297f4337bde7cbeb0a5a30e76dfd2529d51afb2f0bd",
+      "ticker": "OBSC",
+      "fullName": "Obscura"
+    }
+  ]
+}
